@@ -1,5 +1,27 @@
 # Deferred Bootstrap modernization review
 
+## Implementation update — 2026-11-14
+
+The user authorized modernization with an explicit constraint: Bootstrap must remain independent of
+other Heimdall packages. Subsequently, the user chose a single ASP.NET Core RCL containing the helpers,
+Bootstrap CSS, all 26 Bootswatch themes (LTR/RTL), and one shared Bootstrap JavaScript bundle. It now
+references ASP.NET Core but has no dependency on Heimdall rendering/server/runtime packages. The
+optional Heimdall frontend plugin proposed below remains superseded and is not part of this implementation.
+
+Implemented XML documentation, .NET 8+ support with .NET 8 and .NET 10 targets, HTML-whitespace tokenization,
+unqualified zero-offset handling, additive Bootstrap 5.3 vocabulary and responsive helpers, framework-neutral
+attribute strings, compatibility-preserving aliases, and framework-neutral recipes. Added dedicated tests
+against pinned upstream Bootstrap 5.3.8 CSS and a snapshot of all 420 shipped constants. Retained the
+legacy Offcanvas constructor, navbar tokens, and Btn.Close output to avoid breaking existing consumers.
+
+XML settings were checked across projects: Rendering, Server, and Functions already enable documentation.
+Bootstrap now enables it without suppressing missing-public-documentation warnings. Web remains unchanged
+at the user's request because it distributes JavaScript. Test and E2E application projects do not need
+public-package IntelliSense artifacts.
+
+The original review below is retained as historical context. Website assets/examples are outside this
+repository's current Bootstrap package implementation; no Heimdall-specific integration was added.
+
 Reviewed 2026-11-07. The user asked to save these thoughts and return to them after the current release
 and template work. This is a review backlog, not approval to implement Bootstrap changes immediately.
 

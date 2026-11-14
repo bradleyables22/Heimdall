@@ -13,10 +13,15 @@
         /// </remarks>
         public static class Opacity
         {
+            /// <summary>Returns <c>opacity-0</c>.</summary>
             public const string Opacity0 = "opacity-0";
+            /// <summary>Returns <c>opacity-25</c>.</summary>
             public const string Opacity25 = "opacity-25";
+            /// <summary>Returns <c>opacity-50</c>.</summary>
             public const string Opacity50 = "opacity-50";
+            /// <summary>Returns <c>opacity-75</c>.</summary>
             public const string Opacity75 = "opacity-75";
+            /// <summary>Returns <c>opacity-100</c>.</summary>
             public const string Opacity100 = "opacity-100";
         }
     }

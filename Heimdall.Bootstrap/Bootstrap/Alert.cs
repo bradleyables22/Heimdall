@@ -10,9 +10,13 @@
         /// creation and management of alert components in applications that use Bootstrap for styling.</remarks>
         public static class Alert
         {
+            /// <summary>Returns <c>alert</c>.</summary>
             public const string Base = "alert";
+            /// <summary>Returns <c>alert-dismissible</c>.</summary>
             public const string Dismissible = "alert-dismissible";
+            /// <summary>Returns <c>alert-heading</c>.</summary>
             public const string Heading = "alert-heading";
+            /// <summary>Returns <c>alert-link</c>.</summary>
             public const string Link = "alert-link";
 
 

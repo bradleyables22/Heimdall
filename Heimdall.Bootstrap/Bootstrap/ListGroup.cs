@@ -10,11 +10,17 @@
         /// classes, enabling consistent and flexible list-based UI components.</remarks>
         public static class ListGroup
         {
+            /// <summary>Returns <c>list-group</c>.</summary>
             public const string Base = "list-group";
+            /// <summary>Returns <c>list-group-item</c>.</summary>
             public const string Item = "list-group-item";
+            /// <summary>Returns <c>list-group-flush</c>.</summary>
             public const string Flush = "list-group-flush";
+            /// <summary>Returns <c>list-group-numbered</c>.</summary>
             public const string Numbered = "list-group-numbered";
+            /// <summary>Returns <c>list-group-horizontal</c>.</summary>
             public const string Horizontal = "list-group-horizontal";
+            /// <summary>Returns <c>list-group-item-action</c>.</summary>
             public const string ItemAction = "list-group-item-action";
 
             /// <summary>

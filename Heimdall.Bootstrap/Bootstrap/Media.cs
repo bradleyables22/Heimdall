@@ -10,7 +10,18 @@
         /// generating ratio-based layout classes, enabling consistent media presentation in UI components.</remarks>
         public static class Media
         {
+            /// <summary>Returns a responsive object-fit utility for images or video.</summary>
+            public static string ObjectFit(ObjectFitKind fit, Breakpoint bp = Breakpoint.None)
+                => Responsive("object-fit", fit switch
+                {
+                    ObjectFitKind.Contain => "contain", ObjectFitKind.Cover => "cover",
+                    ObjectFitKind.Fill => "fill", ObjectFitKind.Scale => "scale", ObjectFitKind.None => "none",
+                    _ => throw new ArgumentOutOfRangeException(nameof(fit))
+                }, bp);
+
+            /// <summary>Returns <c>img-fluid</c>.</summary>
             public const string ImgFluid = "img-fluid";
+            /// <summary>Returns <c>img-thumbnail</c>.</summary>
             public const string ImgThumbnail = "img-thumbnail";
 
             /// <summary>
@@ -30,10 +41,15 @@
                 _ => throw new ArgumentOutOfRangeException(nameof(ratio))
             };
 
+            /// <summary>Returns <c>object-fit-contain</c>.</summary>
             public const string ObjectFitContain = "object-fit-contain";
+            /// <summary>Returns <c>object-fit-cover</c>.</summary>
             public const string ObjectFitCover = "object-fit-cover";
+            /// <summary>Returns <c>object-fit-fill</c>.</summary>
             public const string ObjectFitFill = "object-fit-fill";
+            /// <summary>Returns <c>object-fit-scale</c>.</summary>
             public const string ObjectFitScale = "object-fit-scale";
+            /// <summary>Returns <c>object-fit-none</c>.</summary>
             public const string ObjectFitNone = "object-fit-none";
         }
     }

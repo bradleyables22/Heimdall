@@ -11,39 +11,73 @@
         /// and reduce errors when applying Bootstrap button styles in your application.</remarks>
         public static class Btn
         {
+            /// <summary>Returns <c>btn-group-sm</c>.</summary>
+            public const string GroupSm = "btn-group-sm";
+            /// <summary>Returns <c>btn-group-lg</c>.</summary>
+            public const string GroupLg = "btn-group-lg";
+            /// <summary>Returns <c>btn-check</c>.</summary>
+            public const string Check = "btn-check";
+
+            /// <summary>Returns <c>btn</c>.</summary>
             public const string Base = "btn";
 
             // Solid variants
+            /// <summary>Returns <c>btn btn-primary</c>; includes the base class.</summary>
             public const string Primary = "btn btn-primary";
+            /// <summary>Returns <c>btn btn-secondary</c>; includes the base class.</summary>
             public const string Secondary = "btn btn-secondary";
+            /// <summary>Returns <c>btn btn-success</c>; includes the base class.</summary>
             public const string Success = "btn btn-success";
+            /// <summary>Returns <c>btn btn-danger</c>; includes the base class.</summary>
             public const string Danger = "btn btn-danger";
+            /// <summary>Returns <c>btn btn-warning</c>; includes the base class.</summary>
             public const string Warning = "btn btn-warning";
+            /// <summary>Returns <c>btn btn-info</c>; includes the base class.</summary>
             public const string Info = "btn btn-info";
+            /// <summary>Returns <c>btn btn-light</c>; includes the base class.</summary>
             public const string Light = "btn btn-light";
+            /// <summary>Returns <c>btn btn-dark</c>; includes the base class.</summary>
             public const string Dark = "btn btn-dark";
+            /// <summary>Returns <c>btn btn-link</c>; includes the base class.</summary>
             public const string Link = "btn btn-link";
+            /// <summary>Legacy compound <c>btn btn-close</c> value retained for compatibility.</summary>
+            /// <remarks>Use CloseButton.Base for Bootstrap's standalone close button without regular button styling.</remarks>
             public const string Close = "btn btn-close";
 
             // Outline variants
+            /// <summary>Returns <c>btn btn-outline-primary</c>; includes the base class.</summary>
             public const string OutlinePrimary = "btn btn-outline-primary";
+            /// <summary>Returns <c>btn btn-outline-secondary</c>; includes the base class.</summary>
             public const string OutlineSecondary = "btn btn-outline-secondary";
+            /// <summary>Returns <c>btn btn-outline-success</c>; includes the base class.</summary>
             public const string OutlineSuccess = "btn btn-outline-success";
+            /// <summary>Returns <c>btn btn-outline-danger</c>; includes the base class.</summary>
             public const string OutlineDanger = "btn btn-outline-danger";
+            /// <summary>Returns <c>btn btn-outline-warning</c>; includes the base class.</summary>
             public const string OutlineWarning = "btn btn-outline-warning";
+            /// <summary>Returns <c>btn btn-outline-info</c>; includes the base class.</summary>
             public const string OutlineInfo = "btn btn-outline-info";
+            /// <summary>Returns <c>btn btn-outline-light</c>; includes the base class.</summary>
             public const string OutlineLight = "btn btn-outline-light";
+            /// <summary>Returns <c>btn btn-outline-dark</c>; includes the base class.</summary>
             public const string OutlineDark = "btn btn-outline-dark";
 
             // Sizes
+            /// <summary>Returns <c>btn-sm</c>.</summary>
             public const string Sm = "btn-sm";
+            /// <summary>Returns <c>btn-lg</c>.</summary>
             public const string Lg = "btn-lg";
 
             // States / layouts
+            /// <summary>Returns <c>disabled</c>.</summary>
             public const string Disabled = "disabled";
+            /// <summary>Returns <c>active</c>.</summary>
             public const string Active = "active";
+            /// <summary>Returns <c>btn-group</c>.</summary>
             public const string Group = "btn-group";
+            /// <summary>Returns <c>btn-group-vertical</c>.</summary>
             public const string GroupVertical = "btn-group-vertical";
+            /// <summary>Returns <c>btn-toolbar</c>.</summary>
             public const string Toolbar = "btn-toolbar";
 
             /// <summary>

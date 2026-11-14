@@ -11,11 +11,17 @@
         /// intended to simplify the process of applying consistent background styles in UI components.</remarks>
         public static class Bg
         {
+            /// <summary>Returns <c>bg-body</c>.</summary>
             public const string Body = "bg-body";
+            /// <summary>Returns <c>bg-body-secondary</c>.</summary>
             public const string BodySecondary = "bg-body-secondary";
+            /// <summary>Returns <c>bg-body-tertiary</c>.</summary>
             public const string BodyTertiary = "bg-body-tertiary";
+            /// <summary>Returns <c>bg-transparent</c>.</summary>
             public const string Transparent = "bg-transparent";
+            /// <summary>Returns <c>bg-white</c>.</summary>
             public const string White = "bg-white";
+            /// <summary>Returns <c>bg-black</c>.</summary>
             public const string Black = "bg-black";
 
             /// <summary>
@@ -64,10 +70,15 @@
                 _ => throw new ArgumentOutOfRangeException(nameof(c), $"Color '{c}' is not supported for subtle background.")
             };
 
+            /// <summary>Returns <c>bg-opacity-10</c>.</summary>
             public const string Opacity10 = "bg-opacity-10";
+            /// <summary>Returns <c>bg-opacity-25</c>.</summary>
             public const string Opacity25 = "bg-opacity-25";
+            /// <summary>Returns <c>bg-opacity-50</c>.</summary>
             public const string Opacity50 = "bg-opacity-50";
+            /// <summary>Returns <c>bg-opacity-75</c>.</summary>
             public const string Opacity75 = "bg-opacity-75";
+            /// <summary>Returns <c>bg-opacity-100</c>.</summary>
             public const string Opacity100 = "bg-opacity-100";
 
             /// <summary>

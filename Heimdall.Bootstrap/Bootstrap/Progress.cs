@@ -16,9 +16,16 @@
         /// </remarks>
         public static class Progress
         {
+            /// <summary>Returns <c>progress-stacked</c>.</summary>
+            public const string Stacked = "progress-stacked";
+
+            /// <summary>Returns <c>progress</c>.</summary>
             public const string Base = "progress";
+            /// <summary>Returns <c>progress-bar</c>.</summary>
             public const string Bar = "progress-bar";
+            /// <summary>Returns <c>progress-bar-striped</c>.</summary>
             public const string Striped = "progress-bar-striped";
+            /// <summary>Returns <c>progress-bar-animated</c>.</summary>
             public const string Animated = "progress-bar-animated";
 
             /// <summary>

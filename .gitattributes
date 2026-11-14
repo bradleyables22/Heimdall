@@ -3,6 +3,10 @@
 ###############################################################################
 * text=auto
 
+# Preserve vendored asset hashes across Windows/Linux checkouts.
+Heimdall.Bootstrap/wwwroot/** text eol=lf
+Heimdall.Bootstrap/licenses/** text eol=lf
+
 ###############################################################################
 # Set default behavior for command prompt diff.
 #

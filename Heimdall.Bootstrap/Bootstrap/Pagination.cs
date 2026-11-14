@@ -14,13 +14,20 @@
         /// </remarks>
         public static class Pagination
         {
+            /// <summary>Returns <c>pagination</c>.</summary>
             public const string Base = "pagination";
+            /// <summary>Returns <c>pagination pagination-sm</c>; includes the base class.</summary>
             public const string Sm = "pagination pagination-sm";
+            /// <summary>Returns <c>pagination pagination-lg</c>; includes the base class.</summary>
             public const string Lg = "pagination pagination-lg";
+            /// <summary>Returns <c>page-item</c>.</summary>
             public const string Item = "page-item";
+            /// <summary>Returns <c>page-link</c>.</summary>
             public const string Link = "page-link";
 
+            /// <summary>Returns <c>active</c>.</summary>
             public const string Active = "active";
+            /// <summary>Returns <c>disabled</c>.</summary>
             public const string Disabled = "disabled";
         }
     }

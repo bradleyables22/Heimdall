@@ -12,21 +12,36 @@
         /// can be used without instantiating the class.</remarks>
         public static class Border
         {
+            /// <summary>Returns <c>border</c>.</summary>
             public const string Default = "border";
+            /// <summary>Returns <c>border-0</c>.</summary>
             public const string None = "border-0";
+            /// <summary>Returns <c>border-top</c>.</summary>
             public const string Top = "border-top";
+            /// <summary>Returns <c>border-top-0</c>.</summary>
             public const string Top0 = "border-top-0";
+            /// <summary>Returns <c>border-bottom</c>.</summary>
             public const string Bottom = "border-bottom";
+            /// <summary>Returns <c>border-bottom-0</c>.</summary>
             public const string Bottom0 = "border-bottom-0";
+            /// <summary>Returns <c>border-start</c>.</summary>
             public const string Start = "border-start";
+            /// <summary>Returns <c>border-start-0</c>.</summary>
             public const string Start0 = "border-start-0";
+            /// <summary>Returns <c>border-end</c>.</summary>
             public const string End = "border-end";
+            /// <summary>Returns <c>border-end-0</c>.</summary>
             public const string End0 = "border-end-0";
 
+            /// <summary>Returns <c>border-1</c>.</summary>
             public const string Width1 = "border-1";
+            /// <summary>Returns <c>border-2</c>.</summary>
             public const string Width2 = "border-2";
+            /// <summary>Returns <c>border-3</c>.</summary>
             public const string Width3 = "border-3";
+            /// <summary>Returns <c>border-4</c>.</summary>
             public const string Width4 = "border-4";
+            /// <summary>Returns <c>border-5</c>.</summary>
             public const string Width5 = "border-5";
 
             /// <summary>
@@ -49,31 +64,53 @@
                 _ => throw new ArgumentOutOfRangeException(nameof(c), $"Color '{c}' is not supported for border color.")
             };
 
+            /// <summary>Returns <c>border-opacity-10</c>.</summary>
             public const string Opacity10 = "border-opacity-10";
+            /// <summary>Returns <c>border-opacity-25</c>.</summary>
             public const string Opacity25 = "border-opacity-25";
+            /// <summary>Returns <c>border-opacity-50</c>.</summary>
             public const string Opacity50 = "border-opacity-50";
+            /// <summary>Returns <c>border-opacity-75</c>.</summary>
             public const string Opacity75 = "border-opacity-75";
+            /// <summary>Returns <c>border-opacity-100</c>.</summary>
             public const string Opacity100 = "border-opacity-100";
 
 
+            /// <summary>Returns <c>rounded-0</c>.</summary>
             public const string Rounded0 = "rounded-0";
+            /// <summary>Returns <c>rounded-1</c>.</summary>
             public const string Rounded1 = "rounded-1";
+            /// <summary>Returns <c>rounded-2</c>.</summary>
             public const string Rounded2 = "rounded-2";
+            /// <summary>Returns <c>rounded-3</c>.</summary>
             public const string Rounded3 = "rounded-3";
+            /// <summary>Returns <c>rounded-4</c>.</summary>
             public const string Rounded4 = "rounded-4";
+            /// <summary>Returns <c>rounded-5</c>.</summary>
             public const string Rounded5 = "rounded-5";
+            /// <summary>Returns <c>rounded</c>.</summary>
             public const string Rounded = "rounded";
+            /// <summary>Returns <c>rounded-pill</c>.</summary>
             public const string RoundedPill = "rounded-pill";
+            /// <summary>Returns <c>rounded-circle</c>.</summary>
             public const string RoundedCircle = "rounded-circle";
 
+            /// <summary>Returns <c>rounded-top</c>.</summary>
             public const string RoundedTop = "rounded-top";
+            /// <summary>Returns <c>rounded-bottom</c>.</summary>
             public const string RoundedBottom = "rounded-bottom";
+            /// <summary>Returns <c>rounded-start</c>.</summary>
             public const string RoundedStart = "rounded-start";
+            /// <summary>Returns <c>rounded-end</c>.</summary>
             public const string RoundedEnd = "rounded-end";
 
+            /// <summary>Returns <c>rounded-top-0</c>.</summary>
             public const string RoundedTop0 = "rounded-top-0";
+            /// <summary>Returns <c>rounded-bottom-0</c>.</summary>
             public const string RoundedBottom0 = "rounded-bottom-0";
+            /// <summary>Returns <c>rounded-start-0</c>.</summary>
             public const string RoundedStart0 = "rounded-start-0";
+            /// <summary>Returns <c>rounded-end-0</c>.</summary>
             public const string RoundedEnd0 = "rounded-end-0";
 
             /// <summary>

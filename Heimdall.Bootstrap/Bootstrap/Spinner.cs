@@ -16,9 +16,13 @@
         /// </remarks>
         public static class Spinner
         {
+            /// <summary>Returns <c>spinner-border</c>.</summary>
             public const string Border = "spinner-border";
+            /// <summary>Returns <c>spinner-grow</c>.</summary>
             public const string Grow = "spinner-grow";
+            /// <summary>Returns <c>spinner-border spinner-border-sm</c>; includes the base class.</summary>
             public const string Sm = "spinner-border spinner-border-sm";
+            /// <summary>Returns <c>spinner-grow spinner-grow-sm</c>; includes the base class.</summary>
             public const string GrowSm = "spinner-grow spinner-grow-sm";
 
             /// <summary>

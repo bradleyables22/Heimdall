@@ -10,14 +10,22 @@
         /// class names to promote consistency and reduce errors when building UI components.</remarks>
         public static class Dropdown
         {
+            /// <summary>Returns <c>dropdown</c>.</summary>
             public const string Base = "dropdown";
+            /// <summary>Returns <c>dropdown-toggle</c>.</summary>
             public const string Toggle = "dropdown-toggle";
+            /// <summary>Returns <c>dropdown-menu</c>.</summary>
             public const string Menu = "dropdown-menu";
+            /// <summary>Returns <c>dropdown-item</c>.</summary>
             public const string Item = "dropdown-item";
+            /// <summary>Returns <c>dropdown-divider</c>.</summary>
             public const string Divider = "dropdown-divider";
+            /// <summary>Returns <c>dropdown-header</c>.</summary>
             public const string Header = "dropdown-header";
 
+            /// <summary>Returns <c>dropdown-menu-end</c>.</summary>
             public const string MenuEnd = "dropdown-menu-end";
+            /// <summary>Returns <c>dropdown-menu-start</c>.</summary>
             public const string MenuStart = "dropdown-menu-start";
 
             /// <summary>

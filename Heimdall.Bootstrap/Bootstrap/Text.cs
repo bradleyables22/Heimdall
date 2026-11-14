@@ -18,15 +18,24 @@
         public static class Text
         {
             // Alignment
+            /// <summary>Returns <c>text-start</c>.</summary>
             public const string Start = "text-start";
+            /// <summary>Returns <c>text-center</c>.</summary>
             public const string Center = "text-center";
+            /// <summary>Returns <c>text-end</c>.</summary>
             public const string End = "text-end";
 
+            /// <summary>Returns <c>fs-1</c>.</summary>
             public const string Fs1 = "fs-1";
+            /// <summary>Returns <c>fs-2</c>.</summary>
             public const string Fs2 = "fs-2";
+            /// <summary>Returns <c>fs-3</c>.</summary>
             public const string Fs3 = "fs-3";
+            /// <summary>Returns <c>fs-4</c>.</summary>
             public const string Fs4 = "fs-4";
+            /// <summary>Returns <c>fs-5</c>.</summary>
             public const string Fs5 = "fs-5";
+            /// <summary>Returns <c>fs-6</c>.</summary>
             public const string Fs6 = "fs-6";
 
             /// <summary>
@@ -73,14 +82,21 @@
             }
 
             // Wrapping / breaking
+            /// <summary>Returns <c>text-wrap</c>.</summary>
             public const string Wrap = "text-wrap";
+            /// <summary>Returns <c>text-nowrap</c>.</summary>
             public const string Nowrap = "text-nowrap";
+            /// <summary>Returns <c>text-break</c>.</summary>
             public const string Break = "text-break";
+            /// <summary>Returns <c>text-truncate</c>.</summary>
             public const string Truncate = "text-truncate";
 
             // Transform
+            /// <summary>Returns <c>text-lowercase</c>.</summary>
             public const string Lowercase = "text-lowercase";
+            /// <summary>Returns <c>text-uppercase</c>.</summary>
             public const string Uppercase = "text-uppercase";
+            /// <summary>Returns <c>text-capitalize</c>.</summary>
             public const string Capitalize = "text-capitalize";
 
             /// <summary>
@@ -100,15 +116,24 @@
             };
 
             // Weight / style
+            /// <summary>Returns <c>fw-light</c>.</summary>
             public const string FwLight = "fw-light";
+            /// <summary>Returns <c>fw-lighter</c>.</summary>
             public const string FwLighter = "fw-lighter";
+            /// <summary>Returns <c>fw-normal</c>.</summary>
             public const string FwNormal = "fw-normal";
+            /// <summary>Returns <c>fw-medium</c>.</summary>
             public const string FwMedium = "fw-medium";
+            /// <summary>Returns <c>fw-semibold</c>.</summary>
             public const string FwSemibold = "fw-semibold";
+            /// <summary>Returns <c>fw-bold</c>.</summary>
             public const string FwBold = "fw-bold";
+            /// <summary>Returns <c>fw-bolder</c>.</summary>
             public const string FwBolder = "fw-bolder";
 
+            /// <summary>Returns <c>fst-italic</c>.</summary>
             public const string FstItalic = "fst-italic";
+            /// <summary>Returns <c>fst-normal</c>.</summary>
             public const string FstNormal = "fst-normal";
 
             /// <summary>
@@ -132,9 +157,13 @@
             };
 
             // Line-height
+            /// <summary>Returns <c>lh-1</c>.</summary>
             public const string Lh1 = "lh-1";
+            /// <summary>Returns <c>lh-sm</c>.</summary>
             public const string LhSm = "lh-sm";
+            /// <summary>Returns <c>lh-base</c>.</summary>
             public const string LhBase = "lh-base";
+            /// <summary>Returns <c>lh-lg</c>.</summary>
             public const string LhLg = "lh-lg";
 
             /// <summary>
@@ -155,21 +184,35 @@
             };
 
             // Misc typography
+            /// <summary>Returns <c>lead</c>.</summary>
             public const string Lead = "lead";
+            /// <summary>Returns <c>small</c>.</summary>
             public const string Small = "small";
+            /// <summary>Returns <c>mark</c>.</summary>
             public const string Mark = "mark";
+            /// <summary>Returns <c>font-monospace</c>.</summary>
             public const string Monospace = "font-monospace";
 
             // Colors
+            /// <summary>Returns <c>text-muted</c>.</summary>
             public const string Muted = "text-muted";
+            /// <summary>Returns <c>text-body</c>.</summary>
             public const string Body = "text-body";
+            /// <summary>Returns <c>text-body-secondary</c>.</summary>
             public const string BodySecondary = "text-body-secondary";
+            /// <summary>Returns <c>text-body-tertiary</c>.</summary>
             public const string BodyTertiary = "text-body-tertiary";
+            /// <summary>Returns <c>text-body-emphasis</c>.</summary>
             public const string BodyEmphasis = "text-body-emphasis";
+            /// <summary>Returns <c>text-reset</c>.</summary>
             public const string Reset = "text-reset";
+            /// <summary>Returns <c>text-white</c>.</summary>
             public const string White = "text-white";
+            /// <summary>Returns <c>text-black</c>.</summary>
             public const string Black = "text-black";
+            /// <summary>Returns <c>text-black-50</c>.</summary>
             public const string Black50 = "text-black-50";
+            /// <summary>Returns <c>text-white-50</c>.</summary>
             public const string White50 = "text-white-50";
 
             /// <summary>
@@ -218,18 +261,27 @@
             };
 
             // Opacity
+            /// <summary>Returns <c>text-opacity-25</c>.</summary>
             public const string Opacity25 = "text-opacity-25";
+            /// <summary>Returns <c>text-opacity-50</c>.</summary>
             public const string Opacity50 = "text-opacity-50";
+            /// <summary>Returns <c>text-opacity-75</c>.</summary>
             public const string Opacity75 = "text-opacity-75";
+            /// <summary>Returns <c>text-opacity-100</c>.</summary>
             public const string Opacity100 = "text-opacity-100";
 
+            /// <summary>Opacity percentages supported by Bootstrap text utilities.</summary>
             public enum TextOpacity
-            {
-                Opacity25,
-                Opacity50,
-                Opacity75,
-                Opacity100
-            }
+        {
+            /// <summary>Opacity25.</summary>
+            Opacity25,
+            /// <summary>Opacity50.</summary>
+            Opacity50,
+            /// <summary>Opacity75.</summary>
+            Opacity75,
+            /// <summary>Opacity100.</summary>
+            Opacity100
+        }
 
             /// <summary>
             /// Returns the CSS class string corresponding to the specified text opacity.
@@ -249,24 +301,40 @@
             };
 
             // Decorations
+            /// <summary>Returns <c>text-decoration-none</c>.</summary>
             public const string DecorationNone = "text-decoration-none";
+            /// <summary>Returns <c>text-decoration-underline</c>.</summary>
             public const string DecorationUnderline = "text-decoration-underline";
+            /// <summary>Returns <c>text-decoration-line-through</c>.</summary>
             public const string DecorationLineThrough = "text-decoration-line-through";
 
             // Links
+            /// <summary>Returns <c>link-opacity-10</c>.</summary>
             public const string LinkOpacity10 = "link-opacity-10";
+            /// <summary>Returns <c>link-opacity-25</c>.</summary>
             public const string LinkOpacity25 = "link-opacity-25";
+            /// <summary>Returns <c>link-opacity-50</c>.</summary>
             public const string LinkOpacity50 = "link-opacity-50";
+            /// <summary>Returns <c>link-opacity-75</c>.</summary>
             public const string LinkOpacity75 = "link-opacity-75";
+            /// <summary>Returns <c>link-opacity-100</c>.</summary>
             public const string LinkOpacity100 = "link-opacity-100";
 
+            /// <summary>Returns <c>link-underline</c>.</summary>
             public const string LinkUnderline = "link-underline";
+            /// <summary>Returns <c>link-underline-opacity-0</c>.</summary>
             public const string LinkUnderlineOpacity0 = "link-underline-opacity-0";
+            /// <summary>Returns <c>link-underline-opacity-10</c>.</summary>
             public const string LinkUnderlineOpacity10 = "link-underline-opacity-10";
+            /// <summary>Returns <c>link-underline-opacity-25</c>.</summary>
             public const string LinkUnderlineOpacity25 = "link-underline-opacity-25";
+            /// <summary>Returns <c>link-underline-opacity-50</c>.</summary>
             public const string LinkUnderlineOpacity50 = "link-underline-opacity-50";
+            /// <summary>Returns <c>link-underline-opacity-75</c>.</summary>
             public const string LinkUnderlineOpacity75 = "link-underline-opacity-75";
+            /// <summary>Returns <c>link-underline-opacity-100</c>.</summary>
             public const string LinkUnderlineOpacity100 = "link-underline-opacity-100";
+            /// <summary>Returns <c>stretched-link</c>.</summary>
             public const string StretchedLink = "stretched-link";
 
             /// <summary>

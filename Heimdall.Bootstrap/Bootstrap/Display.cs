@@ -11,16 +11,30 @@
         /// class names. It is intended to simplify the process of applying consistent display styles in UI components.</remarks>
         public static class Display
         {
+            /// <summary>Returns a print-media display class, such as d-print-none.</summary>
+            public static string Print(DisplayKind kind) => "d-print-" + Kind(kind).Substring(2);
+
+            /// <summary>Returns <c>d-block</c>.</summary>
             public const string Block = "d-block";
+            /// <summary>Returns <c>d-inline</c>.</summary>
             public const string Inline = "d-inline";
+            /// <summary>Returns <c>d-inline-block</c>.</summary>
             public const string InlineBlock = "d-inline-block";
+            /// <summary>Returns <c>d-grid</c>.</summary>
             public const string Grid = "d-grid";
+            /// <summary>Returns <c>d-inline-grid</c>.</summary>
             public const string InlineGrid = "d-inline-grid";
+            /// <summary>Returns <c>d-flex</c>.</summary>
             public const string Flex = "d-flex";
+            /// <summary>Returns <c>d-inline-flex</c>.</summary>
             public const string InlineFlex = "d-inline-flex";
+            /// <summary>Returns <c>d-table</c>.</summary>
             public const string Table = "d-table";
+            /// <summary>Returns <c>d-table-row</c>.</summary>
             public const string TableRow = "d-table-row";
+            /// <summary>Returns <c>d-table-cell</c>.</summary>
             public const string TableCell = "d-table-cell";
+            /// <summary>Returns <c>d-none</c>.</summary>
             public const string None = "d-none";
 
             /// <summary>
@@ -79,11 +93,17 @@
                     : $"d-{Bp(bp)}-{k}";
             }
 
+            /// <summary>Returns <c>display-1</c>.</summary>
             public const string Display1 = "display-1";
+            /// <summary>Returns <c>display-2</c>.</summary>
             public const string Display2 = "display-2";
+            /// <summary>Returns <c>display-3</c>.</summary>
             public const string Display3 = "display-3";
+            /// <summary>Returns <c>display-4</c>.</summary>
             public const string Display4 = "display-4";
+            /// <summary>Returns <c>display-5</c>.</summary>
             public const string Display5 = "display-5";
+            /// <summary>Returns <c>display-6</c>.</summary>
             public const string Display6 = "display-6";
 
             /// <summary>

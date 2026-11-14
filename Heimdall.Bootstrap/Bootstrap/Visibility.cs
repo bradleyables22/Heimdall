@@ -16,10 +16,15 @@
         /// </remarks>
         public static class Visibility
         {
+            /// <summary>Returns <c>visible</c>.</summary>
             public const string Visible = "visible";
+            /// <summary>Returns <c>invisible</c>.</summary>
             public const string Invisible = "invisible";
+            /// <summary>Returns <c>visually-hidden</c>.</summary>
             public const string VisuallyHidden = "visually-hidden";
+            /// <summary>Returns <c>visually-hidden-focusable</c>.</summary>
             public const string VisuallyHiddenFocusable = "visually-hidden-focusable";
+            /// <summary>Returns <c>fade</c>.</summary>
             public const string Fade = "fade";
         }
     }

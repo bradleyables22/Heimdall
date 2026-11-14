@@ -17,9 +17,13 @@
         /// </remarks>
         public static class Shadow
         {
+            /// <summary>Returns <c>shadow-none</c>.</summary>
             public const string None = "shadow-none";
+            /// <summary>Returns <c>shadow-sm</c>.</summary>
             public const string Sm = "shadow-sm";
+            /// <summary>Returns <c>shadow</c>.</summary>
             public const string Default = "shadow";
+            /// <summary>Returns <c>shadow-lg</c>.</summary>
             public const string Lg = "shadow-lg";
 
             /// <summary>

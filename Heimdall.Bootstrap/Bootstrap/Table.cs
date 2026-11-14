@@ -18,14 +18,23 @@
         /// </remarks>
         public static class Table
         {
+            /// <summary>Returns <c>table</c>.</summary>
             public const string Base = "table";
+            /// <summary>Returns <c>table-sm</c>.</summary>
             public const string Sm = "table-sm";
+            /// <summary>Returns <c>table-striped</c>.</summary>
             public const string Striped = "table-striped";
+            /// <summary>Returns <c>table-striped-columns</c>.</summary>
             public const string StripedColumns = "table-striped-columns";
+            /// <summary>Returns <c>table-hover</c>.</summary>
             public const string Hover = "table-hover";
+            /// <summary>Returns <c>table-bordered</c>.</summary>
             public const string Bordered = "table-bordered";
+            /// <summary>Returns <c>table-borderless</c>.</summary>
             public const string Borderless = "table-borderless";
+            /// <summary>Returns <c>table-active</c>.</summary>
             public const string Active = "table-active";
+            /// <summary>Returns <c>table-responsive</c>.</summary>
             public const string Responsive = "table-responsive";
 
             /// <summary>

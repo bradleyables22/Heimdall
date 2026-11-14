@@ -10,21 +10,38 @@
         /// and flexible modal implementations in UI components.</remarks>
         public static class Modal
         {
+            /// <summary>The modal base class; alias for ModalBase.</summary>
+            public const string Base = ModalBase;
+
+            /// <summary>Returns <c>modal</c>.</summary>
             public const string ModalBase = "modal";
+            /// <summary>Returns <c>modal-dialog</c>.</summary>
             public const string Dialog = "modal-dialog";
+            /// <summary>Returns <c>modal-content</c>.</summary>
             public const string Content = "modal-content";
+            /// <summary>Returns <c>modal-header</c>.</summary>
             public const string Header = "modal-header";
+            /// <summary>Returns <c>modal-body</c>.</summary>
             public const string Body = "modal-body";
+            /// <summary>Returns <c>modal-footer</c>.</summary>
             public const string Footer = "modal-footer";
+            /// <summary>Returns <c>modal-title</c>.</summary>
             public const string Title = "modal-title";
+            /// <summary>Returns <c>modal-backdrop</c>.</summary>
             public const string Backdrop = "modal-backdrop";
 
+            /// <summary>Returns <c>modal-dialog-centered</c>.</summary>
             public const string DialogCentered = "modal-dialog-centered";
+            /// <summary>Returns <c>modal-dialog-scrollable</c>.</summary>
             public const string DialogScrollable = "modal-dialog-scrollable";
 
+            /// <summary>Returns <c>modal-sm</c>.</summary>
             public const string Sm = "modal-sm";
+            /// <summary>Returns <c>modal-lg</c>.</summary>
             public const string Lg = "modal-lg";
+            /// <summary>Returns <c>modal-xl</c>.</summary>
             public const string Xl = "modal-xl";
+            /// <summary>Returns <c>modal-fullscreen</c>.</summary>
             public const string Fullscreen = "modal-fullscreen";
 
             /// <summary>

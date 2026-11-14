@@ -9,7 +9,9 @@
         /// components. This class is static and cannot be instantiated.</remarks>
         public static class Badge
         {
+            /// <summary>Returns <c>badge</c>.</summary>
             public const string Base = "badge";
+            /// <summary>Returns <c>rounded-pill</c>.</summary>
             public const string Pill = "rounded-pill";
 
             /// <summary>

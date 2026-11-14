@@ -16,9 +16,16 @@
         /// </remarks>
         public static class Toast
         {
+            /// <summary>The toast base class; alias for ToastBase.</summary>
+            public const string Base = ToastBase;
+
+            /// <summary>Returns <c>toast-container</c>.</summary>
             public const string Container = "toast-container";
+            /// <summary>Returns <c>toast</c>.</summary>
             public const string ToastBase = "toast";
+            /// <summary>Returns <c>toast-header</c>.</summary>
             public const string Header = "toast-header";
+            /// <summary>Returns <c>toast-body</c>.</summary>
             public const string Body = "toast-body";
         }
     }

@@ -1,5 +1,22 @@
 # HeimdallFramework.Bootstrap changelog
 
+## Unreleased
+
+- Converted the package to an ASP.NET Core Razor Class Library, still independent of other Heimdall packages.
+- Bundled Bootstrap 5.3.8 and all 26 Bootswatch 5.3.8 themes in minified LTR/RTL variants, plus one shared
+  Bootstrap JavaScript bundle including Popper. Added upstream licenses and a reproducible asset manifest.
+- Added BootstrapTheme and BootstrapAssets for typed theme selection and path-base-aware static asset URLs.
+
+- Supports .NET 8+ with .NET 8 and .NET 10 targets and no dependencies on other Heimdall packages.
+- Enabled XML documentation, including every public class, enum member, and class constant.
+- Fixed class composition across HTML whitespace and documented that class order does not affect CSS specificity.
+- Fixed the unqualified zero offset to return an empty string; responsive zero offsets still emit reset classes.
+- Added responsive column, flex, object-fit, offcanvas, and print helpers; form, navigation, and progress classes;
+  placeholders, focus rings, icon links, links, carousel, collapse, tooltip, popover, and standalone close-button groups.
+- Added framework-neutral Bootstrap attribute names and toggle, dismiss, and color-mode values.
+- Added Base aliases for Modal and Toast while preserving all shipped constant values and existing public types.
+- Added Bootstrap 5.3.8 compatibility tests, boundary tests, usage recipes, and legacy navbar/close-button guidance.
+
 ## [5.0.1] - 2026-06-24
 
 ### Changed

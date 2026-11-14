@@ -17,10 +17,15 @@
         /// </remarks>
         public static class ZIndex
         {
+            /// <summary>Returns <c>z-n1</c>.</summary>
             public const string N1 = "z-n1";
+            /// <summary>Returns <c>z-0</c>.</summary>
             public const string Z0 = "z-0";
+            /// <summary>Returns <c>z-1</c>.</summary>
             public const string Z1 = "z-1";
+            /// <summary>Returns <c>z-2</c>.</summary>
             public const string Z2 = "z-2";
+            /// <summary>Returns <c>z-3</c>.</summary>
             public const string Z3 = "z-3";
         }
     }

@@ -10,16 +10,31 @@
         /// simplify the process of constructing consistent and flexible layouts in UI components.</remarks>
         public static class Layout
         {
+            /// <summary>Returns an equal-width column class at the specified breakpoint.</summary>
+            public static string ColAt(Breakpoint bp) => Responsive("col", null, bp);
+            /// <summary>Returns a content-sized row column class, optionally at a breakpoint.</summary>
+            public static string RowColsAuto(Breakpoint bp = Breakpoint.None) => Responsive("row-cols", "auto", bp);
+
+            /// <summary>Returns <c>container</c>.</summary>
             public const string Container = "container";
+            /// <summary>Returns <c>container-fluid</c>.</summary>
             public const string ContainerFluid = "container-fluid";
+            /// <summary>Returns <c>container-sm</c>.</summary>
             public const string ContainerSm = "container-sm";
+            /// <summary>Returns <c>container-md</c>.</summary>
             public const string ContainerMd = "container-md";
+            /// <summary>Returns <c>container-lg</c>.</summary>
             public const string ContainerLg = "container-lg";
+            /// <summary>Returns <c>container-xl</c>.</summary>
             public const string ContainerXl = "container-xl";
+            /// <summary>Returns <c>container-xxl</c>.</summary>
             public const string ContainerXxl = "container-xxl";
 
+            /// <summary>Returns <c>row</c>.</summary>
             public const string Row = "row";
+            /// <summary>Returns <c>col</c>.</summary>
             public const string Col = "col";
+            /// <summary>Returns <c>col-auto</c>.</summary>
             public const string ColAuto = "col-auto";
 
             /// <summary>
@@ -82,7 +97,8 @@
             /// <c>offset-md-3</c>, typically for shifting columns within a grid layout.</remarks>
             /// <param name="span">The number of columns to offset. Must be between 0 and 11.</param>
             /// <param name="bp">An optional breakpoint at which the offset should apply.</param>
-            /// <returns>A string containing the CSS class name representing the column offset.</returns>
+            /// <returns>The offset class, or an empty string for zero without a breakpoint (Bootstrap has no offset-0 class).
+            /// An empty result does not reset an offset supplied by another class.</returns>
             /// <exception cref="ArgumentOutOfRangeException">Thrown if span is outside the valid range of 0 to 11.</exception>
             public static string Offset(int span, Breakpoint bp = Breakpoint.None)
             {
@@ -90,7 +106,7 @@
                     throw new ArgumentOutOfRangeException(nameof(span), "Bootstrap offsets are 0..11.");
 
                 return bp == Breakpoint.None
-                    ? $"offset-{span}"
+                    ? (span == 0 ? string.Empty : $"offset-{span}")
                     : $"offset-{Bp(bp)}-{span}";
             }
 
