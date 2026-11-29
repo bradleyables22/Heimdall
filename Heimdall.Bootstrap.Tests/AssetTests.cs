@@ -26,7 +26,7 @@ public class AssetTests
                 Assert.Contains(BootstrapAssets.BootstrapVersion, File.ReadAllText(file));
             }
         }
-        Assert.Equal(54, Directory.GetFiles(Path.Combine(Vendored, "wwwroot"), "*.css", SearchOption.AllDirectories).Length);
+        Assert.Equal(BootstrapAssets.Themes.Count * 2, Directory.GetFiles(Path.Combine(Vendored, "wwwroot"), "*.css", SearchOption.AllDirectories).Length);
         Assert.Single(Directory.GetFiles(Path.Combine(Vendored, "wwwroot"), "*.js", SearchOption.AllDirectories));
         var javascript = File.ReadAllText(LocalAsset(BootstrapAssets.JavaScript()));
         Assert.Contains("Bootstrap v" + BootstrapAssets.BootstrapVersion, javascript);

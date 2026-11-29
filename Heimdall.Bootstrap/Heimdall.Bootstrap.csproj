@@ -8,10 +8,10 @@
     <Nullable>enable</Nullable>
 
 	  <PackageId>HeimdallFramework.Bootstrap</PackageId>
-	  <Version>5.1.3</Version>
+	  <Version>5.1.4</Version>
 	  <PackageReadmeFile>readme.md</PackageReadmeFile>
 	  <Authors>Bradley Ables</Authors>
-	  <Description>Typed Bootstrap helpers, Bootstrap assets, and Bootswatch themes for ASP.NET Core.</Description>
+	  <Description>Typed Bootstrap helpers, Bootstrap assets, Bootswatch themes, and the Midnight dark theme for ASP.NET Core.</Description>
 	  <PackageTags>html;css;bootstrap;bootswatch;aspnetcore;rcl</PackageTags>
 
 	  <RepositoryUrl>https://github.com/bradleyables22/Heimdall</RepositoryUrl>

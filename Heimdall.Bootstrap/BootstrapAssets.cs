@@ -19,7 +19,7 @@ public static class BootstrapAssets
     public static IReadOnlyList<BootstrapTheme> Themes { get; } = Array.AsReadOnly(Enum.GetValues<BootstrapTheme>());
 
     /// <summary>Returns a minified stylesheet URL for the selected theme and writing direction.</summary>
-    /// <param name="theme">Default Bootstrap or one of the bundled Bootswatch themes.</param>
+    /// <param name="theme">Default Bootstrap or one of the bundled themes.</param>
     /// <param name="rtl">Whether to select the right-to-left stylesheet. Also set dir="rtl" on the document.</param>
     /// <param name="pathBase">The host application's Request.PathBase, if hosted under a subdirectory.</param>
     /// <returns>A root-relative, path-base-aware static web asset URL.</returns>
@@ -39,7 +39,7 @@ public static class BootstrapAssets
         => pathBase.Add(new PathString(ContentRoot + asset)).ToUriComponent();
 }
 
-/// <summary>The bundled Bootstrap and Bootswatch 5.3.8 stylesheets. Each theme includes both LTR and RTL CSS.</summary>
+/// <summary>The bundled Bootstrap 5.3.8, Bootswatch, and custom stylesheets. Each theme includes both LTR and RTL CSS.</summary>
 public enum BootstrapTheme
 {
     /// <summary>Default Bootstrap.</summary>
@@ -95,5 +95,7 @@ public enum BootstrapTheme
     /// <summary>Yeti.</summary>
     Yeti,
     /// <summary>Zephyr.</summary>
-    Zephyr
+    Zephyr,
+    /// <summary>Midnight 2.0, a dark-only theme. Set data-bs-theme="dark" on the document.</summary>
+    Midnight
 }

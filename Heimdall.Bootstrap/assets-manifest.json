@@ -27,7 +27,8 @@
     "united",
     "vapor",
     "yeti",
-    "zephyr"
+    "zephyr",
+    "midnight"
   ],
   "files": [
     {
@@ -319,6 +320,16 @@
       "path": "licenses/popper.txt",
       "source": "https://raw.githubusercontent.com/floating-ui/floating-ui/v2.11.8/LICENSE.md",
       "sha256": "bf67e2c9b7974543bb18ced3a0b37f53729aaff953b442dd89a3adaf90fd93e8"
+    },
+    {
+      "path": "wwwroot/css/midnight/bootstrap.min.css",
+      "source": "wwwroot/css/default/bootstrap.min.css + themes/midnight/theme.css",
+      "sha256": "52ca78dbc146d58566a55191c7c36ffbcb44b6776fffa680a6a0e29fb0b50655"
+    },
+    {
+      "path": "wwwroot/css/midnight/bootstrap.rtl.min.css",
+      "source": "wwwroot/css/default/bootstrap.rtl.min.css + themes/midnight/theme.css",
+      "sha256": "65d66ee0a5014d9161555c63968178ecdba4cbbd5ba26074285a8f685245dfcb"
     }
   ]
 }

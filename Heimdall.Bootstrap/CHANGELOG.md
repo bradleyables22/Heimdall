@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added the custom Midnight 2.0 dark theme with typed selection and Bootstrap 5.3.8 LTR/RTL assets.
+
 - Converted the package to an ASP.NET Core Razor Class Library, still independent of other Heimdall packages.
 - Bundled Bootstrap 5.3.8 and all 26 Bootswatch 5.3.8 themes in minified LTR/RTL variants, plus one shared
   Bootstrap JavaScript bundle including Popper. Added upstream licenses and a reproducible asset manifest.

@@ -4,6 +4,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { midnightAssets } from './midnight-assets.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const version = '5.3.8';
@@ -45,6 +46,10 @@ await Promise.all(Array.from({ length: 6 }, async () => {
     downloaded.set(file.path, content);
   }
 }));
+for (const file of await midnightAssets(root, downloaded)) {
+  downloaded.set(file.path, file.content);
+  files.push({ path: file.path, source: file.source });
+}
 for (const file of files) {
   const destination = path.join(root, file.path);
   await mkdir(path.dirname(destination), { recursive: true });
@@ -52,5 +57,5 @@ for (const file of files) {
   await writeFile(destination, content);
   file.sha256 = createHash('sha256').update(content).digest('hex');
 }
-await writeFile(path.join(root, 'assets-manifest.json'), JSON.stringify({ bootstrap: version, bootswatch: version, themes, files }, null, 2) + '\n');
-console.log(`Vendored ${themes.length} Bootswatch themes, default Bootstrap (LTR/RTL), one JS bundle, and licenses.`);
+await writeFile(path.join(root, 'assets-manifest.json'), JSON.stringify({ bootstrap: version, bootswatch: version, themes: [...themes, 'midnight'], files }, null, 2) + '\n');
+console.log(`Vendored ${themes.length} Bootswatch themes, Midnight, default Bootstrap (LTR/RTL), one JS bundle, and licenses.`);
