@@ -34,11 +34,35 @@ public class AssetTests
     }
 
     [Fact]
+    public void MidnightFlavorsHaveDownloadableNamesAndMatchingDirectionalBases()
+    {
+        Assert.Equal(27, BootstrapAssets.Themes.Count);
+        Assert.Equal("/_content/HeimdallFramework.Bootstrap/css/midnight/midnight-dragon-fruit.min.css",
+            BootstrapAssets.Stylesheet(BootstrapTheme.MidnightDragonFruit));
+        Assert.Equal("/_content/HeimdallFramework.Bootstrap/css/midnight/midnight-cherry-lime.rtl.min.css",
+            BootstrapAssets.Stylesheet(BootstrapTheme.MidnightCherryLime, rtl: true));
+        foreach (var rtl in new[] { false, true })
+        {
+            var baseCss = File.ReadAllText(LocalAsset(BootstrapAssets.Stylesheet(BootstrapTheme.Default, rtl))).TrimEnd();
+            foreach (var theme in BootstrapAssets.Themes.Where(theme => theme != BootstrapTheme.Default))
+            {
+                var css = File.ReadAllText(LocalAsset(BootstrapAssets.Stylesheet(theme, rtl)));
+                Assert.StartsWith(baseCss, css);
+                var overrides = css[baseCss.Length..];
+                Assert.Contains("--midnight-bg:", overrides);
+                Assert.Contains(rtl ? "padding-left:" : "padding-right:", overrides);
+                Assert.Contains(rtl ? "background-position: left" : "background-position: right", overrides);
+                if (rtl) Assert.DoesNotContain("padding-right:", overrides);
+            }
+        }
+    }
+
+    [Fact]
     public void AssetUrlsRespectApplicationPathBaseAndRejectUndefinedThemes()
     {
         Assert.Equal("/_content/HeimdallFramework.Bootstrap/css/default/bootstrap.min.css", BootstrapAssets.Stylesheet());
-        Assert.Equal("/portal/_content/HeimdallFramework.Bootstrap/css/darkly/bootstrap.rtl.min.css",
-            BootstrapAssets.Stylesheet(BootstrapTheme.Darkly, rtl: true, new PathString("/portal")));
+        Assert.Equal("/portal/_content/HeimdallFramework.Bootstrap/css/midnight/midnight.rtl.min.css",
+            BootstrapAssets.Stylesheet(BootstrapTheme.Midnight, rtl: true, new PathString("/portal")));
         Assert.Equal("/portal/_content/HeimdallFramework.Bootstrap/js/bootstrap.bundle.min.js",
             BootstrapAssets.JavaScript(new PathString("/portal/")));
         Assert.Equal("/my%20app/_content/HeimdallFramework.Bootstrap/js/bootstrap.bundle.min.js",
@@ -51,7 +75,6 @@ public class AssetTests
     {
         using var manifest = JsonDocument.Parse(File.ReadAllText(Path.Combine(Vendored, "assets-manifest.json")));
         Assert.Equal(BootstrapAssets.BootstrapVersion, manifest.RootElement.GetProperty("bootstrap").GetString());
-        Assert.Equal(BootstrapAssets.BootswatchVersion, manifest.RootElement.GetProperty("bootswatch").GetString());
         foreach (var file in manifest.RootElement.GetProperty("files").EnumerateArray())
         {
             var name = file.GetProperty("path").GetString()!;

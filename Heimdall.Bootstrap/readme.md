@@ -1,10 +1,10 @@
 # HeimdallFramework.Bootstrap
 
-`HeimdallFramework.Bootstrap` provides strongly typed Bootstrap 5.3 helpers, Bootstrap assets, all 26 Bootswatch themes, and the custom Midnight theme in one Razor Class Library for ASP.NET Core.
+`HeimdallFramework.Bootstrap` provides strongly typed Bootstrap 5.3 helpers, Bootstrap assets, and 26 Midnight theme flavors in one Razor Class Library for ASP.NET Core.
 
 The package supports **ASP.NET Core on .NET 8+**, with .NET 8 and .NET 10 targets and XML documentation for IntelliSense. It does not depend on any other Heimdall package. Use the helpers in Razor, Blazor, or an HTML builder, and serve the included assets through ASP.NET Core's standard static web asset support. It does not inject markup, select a theme, or initialize components automatically.
 
-The compatibility baseline is unmodified Bootstrap **5.3.8**. Tests check emitted classes against pinned upstream CSS. Custom Sass builds may change the available utility classes and scales. The package version is independent of the Bootstrap asset version.
+The compatibility baseline is unmodified Bootstrap **5.3.9**. Tests check emitted classes against pinned upstream CSS. Custom Sass builds may change the available utility classes and scales. The package version is independent of the Bootstrap asset version.
 
 ## Install
 
@@ -33,19 +33,18 @@ For a Razor layout:
 
 ```razor
 @using Heimdall.Bootstrap
-<link rel="stylesheet" href="@BootstrapAssets.Stylesheet(BootstrapTheme.Darkly, pathBase: Context.Request.PathBase)" />
+<link rel="stylesheet" href="@BootstrapAssets.Stylesheet(BootstrapTheme.Midnight, pathBase: Context.Request.PathBase)" />
 <script src="@BootstrapAssets.JavaScript(Context.Request.PathBase)"></script>
 ```
 
 Place the stylesheet in the document head and the script before the closing body tag (or use `defer`).
-Load **one** stylesheet: Bootswatch and Midnight themes replace the default Bootstrap CSS. All themes share the
+Load **one** stylesheet: Midnight replaces the default Bootstrap CSS. All themes share the
 **one Bootstrap bundle**, which includes Popper. Omit JavaScript for pages using only CSS features.
 
 ```csharp
 BootstrapAssets.Stylesheet();                         // default Bootstrap
-BootstrapAssets.Stylesheet(BootstrapTheme.Sandstone);  // Bootswatch theme
 BootstrapAssets.Stylesheet(BootstrapTheme.Midnight);   // custom theme; set data-bs-theme="dark"
-BootstrapAssets.Stylesheet(BootstrapTheme.Darkly, rtl: true); // also set dir="rtl" on the document
+BootstrapAssets.Stylesheet(BootstrapTheme.Midnight, rtl: true); // also set dir="rtl" on the document
 BootstrapAssets.Themes;                               // read-only theme catalog
 ```
 
@@ -53,8 +52,8 @@ The URLs follow these stable paths:
 
 ```text
 /_content/HeimdallFramework.Bootstrap/css/default/bootstrap.min.css
-/_content/HeimdallFramework.Bootstrap/css/darkly/bootstrap.min.css
-/_content/HeimdallFramework.Bootstrap/css/darkly/bootstrap.rtl.min.css
+/_content/HeimdallFramework.Bootstrap/css/midnight/midnight.min.css
+/_content/HeimdallFramework.Bootstrap/css/midnight/midnight.rtl.min.css
 /_content/HeimdallFramework.Bootstrap/js/bootstrap.bundle.min.js
 ```
 
@@ -63,25 +62,59 @@ use the same helpers with the application's configured path base; `Context.Reque
 above is specific to Razor views/pages. Hosts using fingerprinted static assets can resolve these paths
 through their normal ASP.NET Core asset collection.
 
-Included themes: Default, Brite, Cerulean, Cosmo, Cyborg, Darkly, Flatly, Journal, Litera, Lumen, Lux,
-Materia, Minty, Morph, Pulse, Quartz, Sandstone, Simplex, Sketchy, Slate, Solar, Spacelab, Superhero,
-United, Vapor, Yeti, Zephyr, and Midnight. Every theme includes minified LTR and RTL CSS. Browsers download only
+Included themes: Default and the 26 Midnight flavors listed below. Every theme includes minified LTR and RTL CSS. Browsers download only
 the files the page loads, not every theme in the package.
 
-Assets are pinned to Bootstrap/Bootswatch **5.3.8** and included in the package; builds do not download
-them. Some upstream themes import Google Fonts. See `THIRD-PARTY-NOTICES.md` for licenses and font
-hosting considerations. Source maps and Sass sources are not included.
+Assets are pinned to Bootstrap **5.3.9** and included in the package; builds do not download
+them. See `THIRD-PARTY-NOTICES.md` for licenses. Source maps and Sass sources are not included.
 
 ## Midnight
 
-Midnight 2.0 is a dark-only theme. Set `data-bs-theme="dark"` on the `<html>` element and load
+The Midnight collection contains 26 dark-only flavors. Set `data-bs-theme="dark"` on the `<html>` element and load
 `BootstrapAssets.Stylesheet(BootstrapTheme.Midnight)` as the only stylesheet. Use `rtl: true`
 and `dir="rtl"` for right-to-left layouts. Interactive components use the same shared bundle.
 
-The supplied Midnight overrides are combined with the bundled Bootstrap 5.3.8 LTR/RTL CSS.
-The editable overrides live in `themes/midnight/theme.css` in the source repository. Regenerate
-Midnight and its manifest hashes offline with `node Heimdall.Bootstrap/tools/build-midnight.mjs`.
-The upstream asset refresh also rebuilds Midnight. Demo gallery styles are not included.
+The collection was supplied on Bootstrap 5.3.6. Its theme styles are packaged with the project's
+Bootstrap 5.3.9 base in complete LTR/RTL stylesheets. Custom themes are maintained
+by replacing their compiled CSS and updating the manifest hashes. The upstream asset refresh
+preserves custom theme files. No editable theme sources or theme-specific build tools are required.
+
+
+| Flavor | Theme selection |
+| --- | --- |
+| Arctic Berry | `BootstrapTheme.MidnightArcticBerry` |
+| Black Cherry | `BootstrapTheme.MidnightBlackCherry` |
+| Black Forest | `BootstrapTheme.MidnightBlackForest` |
+| Blackberry | `BootstrapTheme.MidnightBlackberry` |
+| Blood Orange | `BootstrapTheme.MidnightBloodOrange` |
+| Blue Lagoon | `BootstrapTheme.MidnightBlueLagoon` |
+| Blue Raspberry | `BootstrapTheme.MidnightBlueRaspberry` |
+| Blueberry | `BootstrapTheme.MidnightBlueberry` |
+| Caramel | `BootstrapTheme.MidnightCaramel` |
+| Cherry Lime | `BootstrapTheme.MidnightCherryLime` |
+| Cherry | `BootstrapTheme.MidnightCherry` |
+| Coconut | `BootstrapTheme.MidnightCoconut` |
+| Dragon Fruit | `BootstrapTheme.MidnightDragonFruit` |
+| Espresso | `BootstrapTheme.MidnightEspresso` |
+| Grape Lemon | `BootstrapTheme.MidnightGrapeLemon` |
+| Licorice | `BootstrapTheme.MidnightLicorice` |
+| Lime | `BootstrapTheme.MidnightLime` |
+| Mango Lime | `BootstrapTheme.MidnightMangoLime` |
+| Matcha | `BootstrapTheme.MidnightMatcha` |
+| Mint | `BootstrapTheme.MidnightMint` |
+| Orange | `BootstrapTheme.MidnightOrange` |
+| Original | `BootstrapTheme.Midnight` |
+| Peach | `BootstrapTheme.MidnightPeach` |
+| Pineapple | `BootstrapTheme.MidnightPineapple` |
+| Strawberry Kiwi | `BootstrapTheme.MidnightStrawberryKiwi` |
+| Watermelon | `BootstrapTheme.MidnightWatermelon` |
+
+Download files use lowercase, hyphenated names: `midnight.min.css`, `midnight-dragon-fruit.min.css`,
+and `midnight-cherry-lime.min.css`. RTL files add `.rtl` before `.min.css`.
+Each file includes Bootstrap; load one theme stylesheet and set `data-bs-theme="dark"`.
+These files can be served directly from a website, without .NET or a build step.
+
+Original uses the existing `BootstrapTheme.Midnight` selection. All flavors use the shared JavaScript bundle.
 
 ## Compose classes
 

@@ -1,320 +1,53 @@
 {
-  "bootstrap": "5.3.8",
-  "bootswatch": "5.3.8",
+  "bootstrap": "5.3.9",
   "themes": [
-    "brite",
-    "cerulean",
-    "cosmo",
-    "cyborg",
-    "darkly",
-    "flatly",
-    "journal",
-    "litera",
-    "lumen",
-    "lux",
-    "materia",
-    "minty",
-    "morph",
-    "pulse",
-    "quartz",
-    "sandstone",
-    "simplex",
-    "sketchy",
-    "slate",
-    "solar",
-    "spacelab",
-    "superhero",
-    "united",
-    "vapor",
-    "yeti",
-    "zephyr",
-    "midnight"
+    "midnight",
+    "midnightarcticberry",
+    "midnightblackcherry",
+    "midnightblackforest",
+    "midnightblackberry",
+    "midnightbloodorange",
+    "midnightbluelagoon",
+    "midnightblueraspberry",
+    "midnightblueberry",
+    "midnightcaramel",
+    "midnightcherrylime",
+    "midnightcherry",
+    "midnightcoconut",
+    "midnightdragonfruit",
+    "midnightespresso",
+    "midnightgrapelemon",
+    "midnightlicorice",
+    "midnightlime",
+    "midnightmangolime",
+    "midnightmatcha",
+    "midnightmint",
+    "midnightorange",
+    "midnightpeach",
+    "midnightpineapple",
+    "midnightstrawberrykiwi",
+    "midnightwatermelon"
   ],
   "files": [
     {
       "path": "wwwroot/css/default/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/twbs/bootstrap/v5.3.8/dist/css/bootstrap.min.css",
-      "sha256": "8f8173cb2d8f867274aeb0cb15328e60f490c7f272351e51a55f1dabb486e4ff"
+      "source": "https://raw.githubusercontent.com/twbs/bootstrap/v5.3.9/dist/css/bootstrap.min.css",
+      "sha256": "06395d93f5adbc0593ed84544eb043fa32ab8619c6b7195e803e119f5b9f3672"
     },
     {
       "path": "wwwroot/css/default/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/twbs/bootstrap/v5.3.8/dist/css/bootstrap.rtl.min.css",
-      "sha256": "df9a9caddb8f7927111c4d05f615671398d143eace3e987a9e2cc488dd5106af"
-    },
-    {
-      "path": "wwwroot/css/brite/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/brite/bootstrap.min.css",
-      "sha256": "da3ec1fe8a2d3fc447a48f8c87f1dfa2f052361b3f5289b565154f724fe46863"
-    },
-    {
-      "path": "wwwroot/css/brite/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/brite/bootstrap.rtl.min.css",
-      "sha256": "9a9a1acdcaf4654415d78a705b1bbaa118e6f6db84872abc42abd42db9c030dc"
-    },
-    {
-      "path": "wwwroot/css/cerulean/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/cerulean/bootstrap.min.css",
-      "sha256": "dd668093997c13091ac2d8a3f89b8ac573058784d0b7fb530b6801b7dbeb04df"
-    },
-    {
-      "path": "wwwroot/css/cerulean/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/cerulean/bootstrap.rtl.min.css",
-      "sha256": "17773261dd37b292a3dfea490a3cae59bbdeb04f39e3e689a5c6acdcab0ee323"
-    },
-    {
-      "path": "wwwroot/css/cosmo/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/cosmo/bootstrap.min.css",
-      "sha256": "c0608fd624b86a42042f66446f8d97ab78271d93680afd5a9c96421706de1c3e"
-    },
-    {
-      "path": "wwwroot/css/cosmo/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/cosmo/bootstrap.rtl.min.css",
-      "sha256": "0d3d17a9bfe49208468c5be9a8e797f0243ee3b6fd373ac8db8ad0318997fca9"
-    },
-    {
-      "path": "wwwroot/css/cyborg/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/cyborg/bootstrap.min.css",
-      "sha256": "18cf5e49a159fcb1ded2182f523bfa5990c97d31a55f3affbe51ceb76beeb53b"
-    },
-    {
-      "path": "wwwroot/css/cyborg/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/cyborg/bootstrap.rtl.min.css",
-      "sha256": "22d41b2dade0fd65c2adf2024fd90ea1c9f998bf6f4ea0c3221114e450b7aa75"
-    },
-    {
-      "path": "wwwroot/css/darkly/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/darkly/bootstrap.min.css",
-      "sha256": "f1c93a5ce4e246964f54683a2f6455f3de1cfd7fbf650296d53523aa039bd60f"
-    },
-    {
-      "path": "wwwroot/css/darkly/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/darkly/bootstrap.rtl.min.css",
-      "sha256": "a4089fc4891bad22d458ca691b6a611324ea2d2664f14218c3d26b36e9426da5"
-    },
-    {
-      "path": "wwwroot/css/flatly/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/flatly/bootstrap.min.css",
-      "sha256": "e3f4ca85a4fde12dbb24cf59628ba9d026eb630ff46cf16294fffdab562ba1bd"
-    },
-    {
-      "path": "wwwroot/css/flatly/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/flatly/bootstrap.rtl.min.css",
-      "sha256": "d6a71d92324ba542f6aee85c14a794b607d353c445bd29c9b243ba50e091de2c"
-    },
-    {
-      "path": "wwwroot/css/journal/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/journal/bootstrap.min.css",
-      "sha256": "b7a492ffb9a8b13b3b41854cd0aca2434882e001136e1278bbdaaefce162dbfb"
-    },
-    {
-      "path": "wwwroot/css/journal/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/journal/bootstrap.rtl.min.css",
-      "sha256": "bedca677bcc8e7e4e0c5dc27e0707ae44ac5a58d0251ee863825d9deb2d596cc"
-    },
-    {
-      "path": "wwwroot/css/litera/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/litera/bootstrap.min.css",
-      "sha256": "874a9669eb94b8e80cfc0024e15438c22af5abcf34b1946dd3d33a14a6e99124"
-    },
-    {
-      "path": "wwwroot/css/litera/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/litera/bootstrap.rtl.min.css",
-      "sha256": "703f143000b0e76adb589bf981c04c814a0b552b4f0432af4ec5883d6894e46f"
-    },
-    {
-      "path": "wwwroot/css/lumen/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/lumen/bootstrap.min.css",
-      "sha256": "c0916696e6be40ace960290168b03433ae630cc7f574fa98683e254c25fe8e95"
-    },
-    {
-      "path": "wwwroot/css/lumen/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/lumen/bootstrap.rtl.min.css",
-      "sha256": "ff00aea4d626213c9877c983175b2065532cdf34f03cd10326524ee871e7fd41"
-    },
-    {
-      "path": "wwwroot/css/lux/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/lux/bootstrap.min.css",
-      "sha256": "943f2845dc6101458ff2d9ab85c6810fc4ff3c60c4dee8287972136f1905f7f3"
-    },
-    {
-      "path": "wwwroot/css/lux/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/lux/bootstrap.rtl.min.css",
-      "sha256": "93c8ee1dc4f79caeb678737fa8c0f3a1ded513b3ad80931c00af0257734c2777"
-    },
-    {
-      "path": "wwwroot/css/materia/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/materia/bootstrap.min.css",
-      "sha256": "ea25b4a41ff0d4aa6b76e832c3aa464deac6c02df9cbe01d150f44929e4590e3"
-    },
-    {
-      "path": "wwwroot/css/materia/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/materia/bootstrap.rtl.min.css",
-      "sha256": "c8ae111e6ffdda4cba9f979e55d405e3edaf43e0fd479f9927ffa1d415205d85"
-    },
-    {
-      "path": "wwwroot/css/minty/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/minty/bootstrap.min.css",
-      "sha256": "c906fb0af1fb3827062e941d6d60cc13e9bced060ae59433b900d33dc9fcf560"
-    },
-    {
-      "path": "wwwroot/css/minty/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/minty/bootstrap.rtl.min.css",
-      "sha256": "58766c1e4fda764c65874ec90f0980864b7af3853b4589f18b79a03628dcc855"
-    },
-    {
-      "path": "wwwroot/css/morph/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/morph/bootstrap.min.css",
-      "sha256": "6f4540c650fc9e03864ef12c05758c990d69ac3237ac98fedd687db6494a267e"
-    },
-    {
-      "path": "wwwroot/css/morph/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/morph/bootstrap.rtl.min.css",
-      "sha256": "7636e3ec4e330e4c78220002003a07f60b20e333ed0c50fea6416936c59ac4b5"
-    },
-    {
-      "path": "wwwroot/css/pulse/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/pulse/bootstrap.min.css",
-      "sha256": "19d43e4a3b35512c4ba7858cb0d8fa365a9bdcf2282a86687b9d7b5b33884c10"
-    },
-    {
-      "path": "wwwroot/css/pulse/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/pulse/bootstrap.rtl.min.css",
-      "sha256": "48031018b59667d0d2f996e4fe3fa35a16406bddf54944ed29836c04680c8041"
-    },
-    {
-      "path": "wwwroot/css/quartz/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/quartz/bootstrap.min.css",
-      "sha256": "bb6580e59c53be67e2700eec2c59501e4d8b681ea52da3a522944eab073458e5"
-    },
-    {
-      "path": "wwwroot/css/quartz/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/quartz/bootstrap.rtl.min.css",
-      "sha256": "708f6d943193b14c99147441328d923714d3b8eeb973cf58a964e2c78fc7887e"
-    },
-    {
-      "path": "wwwroot/css/sandstone/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/sandstone/bootstrap.min.css",
-      "sha256": "88fd5dae6bf9e73f9103bf642194a50024739424e0b4e5053e28a993eee845ce"
-    },
-    {
-      "path": "wwwroot/css/sandstone/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/sandstone/bootstrap.rtl.min.css",
-      "sha256": "8b80d174b447bf05740e51f8e8242e8c5a9ff181f434d832a5c2e6e02fd30f2d"
-    },
-    {
-      "path": "wwwroot/css/simplex/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/simplex/bootstrap.min.css",
-      "sha256": "8b848b40928f0d8d6f4ead916bc38173bbb8de501cbcf9c0ea85f4ad089b79dd"
-    },
-    {
-      "path": "wwwroot/css/simplex/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/simplex/bootstrap.rtl.min.css",
-      "sha256": "6351b75a24df66759806dd0a48e150aac4dc882b9b90c8ce96bb63ec531eff9e"
-    },
-    {
-      "path": "wwwroot/css/sketchy/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/sketchy/bootstrap.min.css",
-      "sha256": "7e4ac882fc758153831bf19aa891218e0e9ca0cada7286b966cb82be4d2ae1e2"
-    },
-    {
-      "path": "wwwroot/css/sketchy/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/sketchy/bootstrap.rtl.min.css",
-      "sha256": "a873db860913944d77e1e859a8225dc390ca6257a31f0fa79ccefd166e4bbe8d"
-    },
-    {
-      "path": "wwwroot/css/slate/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/slate/bootstrap.min.css",
-      "sha256": "57b46d0d92e80507fe640a854d06cbe12e79047f38c2dcfc40f5674b9d2067d4"
-    },
-    {
-      "path": "wwwroot/css/slate/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/slate/bootstrap.rtl.min.css",
-      "sha256": "a333022f96468ef7c24d57b392a3eddc8a7ffaabd778ee614ce8e7780d856075"
-    },
-    {
-      "path": "wwwroot/css/solar/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/solar/bootstrap.min.css",
-      "sha256": "90b5635be2c7edfb94b1a9a47f77b32c89eaa3496ed9c7a333cd4d0842ce9dce"
-    },
-    {
-      "path": "wwwroot/css/solar/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/solar/bootstrap.rtl.min.css",
-      "sha256": "8ee1d3deaae87809da5ab9c615ff135cf2f9461c8c6435017093ea99ecf3b771"
-    },
-    {
-      "path": "wwwroot/css/spacelab/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/spacelab/bootstrap.min.css",
-      "sha256": "754bc7d60f7cb63a2eaa597bf023dff8af66b425cdeeff37900be6b00b6d7953"
-    },
-    {
-      "path": "wwwroot/css/spacelab/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/spacelab/bootstrap.rtl.min.css",
-      "sha256": "7d9706489d09041e78f07135a9a7143b458be339999ef6a42e7b2554a840a768"
-    },
-    {
-      "path": "wwwroot/css/superhero/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/superhero/bootstrap.min.css",
-      "sha256": "347f6f9be4b2022e3d769ad1e3483cc7d83ffffb287d04c18e84b25882743bb3"
-    },
-    {
-      "path": "wwwroot/css/superhero/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/superhero/bootstrap.rtl.min.css",
-      "sha256": "99b4b0567ea5919a54b8ea8c3242a4927b15f8ac2ead82fa220d782af9bb3f5b"
-    },
-    {
-      "path": "wwwroot/css/united/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/united/bootstrap.min.css",
-      "sha256": "c8dd4422a8c353b2174cea72618797a54d6138b78e24cb18fea5540ac55d998a"
-    },
-    {
-      "path": "wwwroot/css/united/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/united/bootstrap.rtl.min.css",
-      "sha256": "c674c5ee6230e527ed2a4b898a6feed6774ec1e20222c0f69b759e2843faf499"
-    },
-    {
-      "path": "wwwroot/css/vapor/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/vapor/bootstrap.min.css",
-      "sha256": "19bc25f4c9356935ddcbb2b1edf659f010e1fdaf5926e1fbfa90cda92a666739"
-    },
-    {
-      "path": "wwwroot/css/vapor/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/vapor/bootstrap.rtl.min.css",
-      "sha256": "1b60ce4a9c4d105ddc2960bbfd71cfc0dc408974bedaec8b367a3954068844f5"
-    },
-    {
-      "path": "wwwroot/css/yeti/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/yeti/bootstrap.min.css",
-      "sha256": "b4d9e2cbd4790d6162abf8faaca450662fba35e287b555b674be072a54b7780c"
-    },
-    {
-      "path": "wwwroot/css/yeti/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/yeti/bootstrap.rtl.min.css",
-      "sha256": "8c41fa7824fec489aa827246d6a78c3a663bac7a7cdd8d7367d53e53b6df6d65"
-    },
-    {
-      "path": "wwwroot/css/zephyr/bootstrap.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/zephyr/bootstrap.min.css",
-      "sha256": "11c3886f48a9064a6241265326cd42643b16421ca08f65ea752e598df67d3356"
-    },
-    {
-      "path": "wwwroot/css/zephyr/bootstrap.rtl.min.css",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/dist/zephyr/bootstrap.rtl.min.css",
-      "sha256": "cbd8cec65e14c11842ca652657edc0e2c211218fc4c64ca469807abe64899b7f"
+      "source": "https://raw.githubusercontent.com/twbs/bootstrap/v5.3.9/dist/css/bootstrap.rtl.min.css",
+      "sha256": "98d28e8e60bb5320c40f587ffc90c9ecafa9524d182774d721b077269ac611a6"
     },
     {
       "path": "wwwroot/js/bootstrap.bundle.min.js",
-      "source": "https://raw.githubusercontent.com/twbs/bootstrap/v5.3.8/dist/js/bootstrap.bundle.min.js",
-      "sha256": "c6f670216aedd2c61ec83102f7e40c1c44114eecd7f37b2edc332757390c386a"
+      "source": "https://raw.githubusercontent.com/twbs/bootstrap/v5.3.9/dist/js/bootstrap.bundle.min.js",
+      "sha256": "ba6170d422f7d715ae9ae061f879fb73752f3eeec8108fb75069dcbc0bac30c2"
     },
     {
       "path": "licenses/bootstrap.txt",
-      "source": "https://raw.githubusercontent.com/twbs/bootstrap/v5.3.8/LICENSE",
-      "sha256": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51"
-    },
-    {
-      "path": "licenses/bootswatch.txt",
-      "source": "https://raw.githubusercontent.com/thomaspark/bootswatch/v5.3.8/LICENSE",
-      "sha256": "af0520cd61f5231a8e158cbbeb79c837f8d65d0b288c14fae8d648f9e6204ce1"
+      "source": "https://raw.githubusercontent.com/twbs/bootstrap/v5.3.9/LICENSE",
+      "sha256": "bc0cd18d94c028f1c0b62ec9fdaddcb9921c1e07c29cf52dc7df8cca9daf2488"
     },
     {
       "path": "licenses/popper.txt",
@@ -322,14 +55,264 @@
       "sha256": "bf67e2c9b7974543bb18ced3a0b37f53729aaff953b442dd89a3adaf90fd93e8"
     },
     {
-      "path": "wwwroot/css/midnight/bootstrap.min.css",
-      "source": "wwwroot/css/default/bootstrap.min.css + themes/midnight/theme.css",
-      "sha256": "52ca78dbc146d58566a55191c7c36ffbcb44b6776fffa680a6a0e29fb0b50655"
+      "path": "wwwroot/css/midnight/midnight-arctic-berry.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/arctic-berry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "ee97b0944de79e033a187342932f9756a500f8f2eadbcbc95330de074620da90"
     },
     {
-      "path": "wwwroot/css/midnight/bootstrap.rtl.min.css",
-      "source": "wwwroot/css/default/bootstrap.rtl.min.css + themes/midnight/theme.css",
-      "sha256": "65d66ee0a5014d9161555c63968178ecdba4cbbd5ba26074285a8f685245dfcb"
+      "path": "wwwroot/css/midnight/midnight-arctic-berry.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/arctic-berry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "5b2b285ceae7f077df718070721d1601c80c08353a28ae37e6ee0fa1e76c8c15"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-black-cherry.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/black-cherry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "b9c28d625c40586e6b8cfe5b714b2989c5c057177aa71d1e5eb33bd43efe0344"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-black-cherry.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/black-cherry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "91dc3c3154e71dd2e39d00d587dc65be3a49671251f60360a63e64807fc9036a"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-black-forest.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/black-forest/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "95c682e98b4be055e55592ae86d8bccf803a5b109f5b2fc1315f6bfb20103470"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-black-forest.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/black-forest/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "be1a5c2955833d8e32a93ea4601aa12c159eaed824715a28e87615add51b1083"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-blackberry.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/blackberry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "bd243c36022542e55c173ec934f05e14241a9b5d5ac9471765fbeb30b978136c"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-blackberry.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/blackberry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "28d4b8c42f9e0edcb6792f367a60c36d3b83ac3418e7258c7040a10eff08337d"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-blood-orange.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/blood-orange/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "d216add8167bb244390fa0cd2e258a11c5af5b9499351a2ecf22fc6e765d2a69"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-blood-orange.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/blood-orange/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "d422eb8fdc91305bc77cf5cf9b176c6c0bb27f4c97669cc5a064d6fd29df5cb5"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-blue-lagoon.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/blue-lagoon/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "7a8ebab427ef4d576a2a7b0cd9e917aeddb170a2273d12671b9470694b898709"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-blue-lagoon.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/blue-lagoon/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "d281899e2df00167c88e6a3f549cc0ee9cfb5cb71ea7efceae3b7c9510023557"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-blue-raspberry.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/blue-raspberry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "da88f076ba6576f0136a059b3c934e45723401865d8220f2b5bf250a56b7a3ab"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-blue-raspberry.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/blue-raspberry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "b46927016ce07d029e9df1084c207f44668bac1fa2c4208fa369e7f24b3c703a"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-blueberry.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/blueberry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "5bb0d3aa892617e869e560479d24600a711e33b04329666855f1bca779ec6806"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-blueberry.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/blueberry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "9dee7fa34fa4e5118be8d215f1263e86bf255f6ef36e687b7c5087213a171904"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-caramel.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/caramel/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "ef127aa3a759d41eb877b78b604c160f02dcbd7c452102c584c104e11956c892"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-caramel.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/caramel/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "caaf31a2992478ae903165e47e824cde5091846c3e21de9eddb0e5f7e8fbac94"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-cherry-lime.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/cherry-lime/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "64d5b4382c440672e58989c5307017777f0bc5ebeafb9ca549552343e802e3a2"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-cherry-lime.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/cherry-lime/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "fabe7295bd07d0708577393ac0017c318e3b4456930f6c7f7d4f5b5489b40db3"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-cherry.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/cherry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "09a7ccda0ecabfa36bef57f5b7800cc211c6f30532e6f6709b4999b6ace17aa3"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-cherry.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/cherry/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "1f0a237472b3aa055326d24ad6c1fd5475c8e213c31d5f74327927fc08a7bd6a"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-coconut.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/coconut/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "3c99a3b755fe2ae60112e0a905a4b583985255ccbecdd424c642fa43bc0cdaaf"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-coconut.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/coconut/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "62a03144fa96f275474275e94e6137e1e783b1d81508e5ecdb88c6d99f3d1139"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-dragon-fruit.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/dragon-fruit/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "bb3de47ae63fdd1cc02e209192bcba2b9d5fdb5d40d9bda2589de80271741076"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-dragon-fruit.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/dragon-fruit/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "b81de4d8b0c9bb54193fc4507a63d261b140e5d509f9e343b29bee87b3be1fc9"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-espresso.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/espresso/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "7ca16c88920c0ff2c6dc31c96fc9582d3d0f81838d82ce2eddeed8bcf687916e"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-espresso.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/espresso/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "f68f82f95834bb1fdeb1aca337de2d229e54a7f6e03608089de734d87b6c5082"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-grape-lemon.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/grape-lemon/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "ea6805eb9eab296e56f5d3c5115d1f5ea872bf9a8b61c48ded0faaa9747c00cf"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-grape-lemon.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/grape-lemon/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "c1a94f7700654cc826f406d90939571875eff49bfb63bc87c8fa17b4d9841483"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-licorice.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/licorice/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "36175f5d2ac5d49a83af6e8b97a64ca2c19becf74529c3de518b949500e21edd"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-licorice.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/licorice/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "442eac7fda362121ac119768207e9dc1e065be74be9f8d9d148631fcd4b9d25b"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-lime.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/lime/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "12b97108cd7e5e062ab2ea58eec4fcc073ccd48fde12db585035232659ed03da"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-lime.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/lime/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "eb769785b26e214b0859383c7061779574fc8c80aaba5715d44a71ab5b615648"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-mango-lime.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/mango-lime/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "7edb5dba02f809814f86d8ed5e1abcb2118c5c6127c6b6662780f78b06979a97"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-mango-lime.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/mango-lime/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "121063474594974cc45613149be1ce0ce453a6bbd032a8605a5d7ff4e8b3477b"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-matcha.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/matcha/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "413b39b06f37fd5abbf453fd4e3260c7e1a1719c2aba911b24fc54d5568efc68"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-matcha.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/matcha/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "07d7ec41c3c8af5fbf33333a24aa8559916e9ab02b1bbb4b5c479b616beddfa5"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-mint.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/mint/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "f3b61156573d9fb26eacf4c09ad1e0719f9d27f0bbb96fe9fb803c2d49b4bd4d"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-mint.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/mint/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "78c007a2a60b37314ce82f3bbf6cc525debbed70cfa8d77be458897297447891"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-orange.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/orange/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "466d64c80867ccd33bd43d17c0f4de55a9621f3aba4feb88f70dd55493eb8ae9"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-orange.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/orange/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "041448b5ae2b6c9bf035ca8ac72c557de4bfa533f81ffcac6d8e6a723cb173ff"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/original/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "afd57d22df49e4dca1426f8fac5f7570a8edb604fe02a1a190536c08a10bc0ac"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/original/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "94b73aedfaed5b085722d644a93fa2a5a5ff60361c07a47c3e1286c3c1cb6c82"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-peach.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/peach/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "a411dca9633cb726747f63b7110250820bf9332c7c2518976dde44f7235882d2"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-peach.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/peach/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "cfadf68ec3762b6943209ea2b5a5957f4bc86a1224a7dc2ed3be9cc3b7281b41"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-pineapple.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/pineapple/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "a867e85fa9f82ef883a013039ff6c103468d7e345fa299d6379bcd57aa043024"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-pineapple.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/pineapple/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "6d19f406716aa41731d4ce9e6b0ee2f6f1bd6e56dfa09397a7e0dde5286697df"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-strawberry-kiwi.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/strawberry-kiwi/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "ba2af8e940817c3d2feb13bf9a5de37e8e6e0e750116231c87dd8c232738d22c"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-strawberry-kiwi.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/strawberry-kiwi/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "75ab0668be02cdfcb53da1629455e4f6699d7ebbb1a9ccb50c28044ca630a252"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-watermelon.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/watermelon/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=False",
+      "sha256": "c57bda103351a7529deb21365f3d2a3cc62ee658e615cdcaa0b2c0ca8a9f5e81"
+    },
+    {
+      "path": "wwwroot/css/midnight/midnight-watermelon.rtl.min.css",
+      "source": "midnight-complete-collection.zip: midnight-collection/themes/watermelon/bootstrap.min.css; Bootstrap 5.3.9 base; RTL=True",
+      "sha256": "fc966a9f4bd46780f95402147482bafe966b983846db8cd4d8842102290f712f"
     }
   ]
 }

@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Razor">
+﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
 
   <PropertyGroup>
     <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
@@ -8,11 +8,11 @@
     <Nullable>enable</Nullable>
 
 	  <PackageId>HeimdallFramework.Bootstrap</PackageId>
-	  <Version>5.1.4</Version>
+	  <Version>5.1.5</Version>
 	  <PackageReadmeFile>readme.md</PackageReadmeFile>
 	  <Authors>Bradley Ables</Authors>
-	  <Description>Typed Bootstrap helpers, Bootstrap assets, Bootswatch themes, and the Midnight dark theme for ASP.NET Core.</Description>
-	  <PackageTags>html;css;bootstrap;bootswatch;aspnetcore;rcl</PackageTags>
+	  <Description>Typed Bootstrap helpers, Bootstrap assets, and 26 Midnight dark theme flavors for ASP.NET Core.</Description>
+	  <PackageTags>html;css;bootstrap;aspnetcore;rcl</PackageTags>
 
 	  <RepositoryUrl>https://github.com/bradleyables22/Heimdall</RepositoryUrl>
 	  <RepositoryType>git</RepositoryType>

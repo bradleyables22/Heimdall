@@ -41,6 +41,8 @@
             public const string Lg = "modal-lg";
             /// <summary>Returns <c>modal-xl</c>.</summary>
             public const string Xl = "modal-xl";
+            /// <summary>Returns <c>modal-xxl</c>, available in Bootstrap 5.3.9.</summary>
+            public const string Xxl = "modal-xxl";
             /// <summary>Returns <c>modal-fullscreen</c>.</summary>
             public const string Fullscreen = "modal-fullscreen";
 

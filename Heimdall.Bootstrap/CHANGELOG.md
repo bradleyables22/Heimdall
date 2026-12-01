@@ -2,10 +2,16 @@
 
 ## Unreleased
 
+- Added the Bootstrap 5.3.9 `Modal.Xxl` sizing helper.
+
+- Updated bundled Bootstrap CSS and JavaScript to 5.3.9; Midnight downloads use descriptive hyphenated filenames.
+
+- Added all 26 Midnight collection flavors with typed selection and LTR/RTL assets; refreshed Midnight Original.
+
 - Added the custom Midnight 2.0 dark theme with typed selection and Bootstrap 5.3.8 LTR/RTL assets.
 
 - Converted the package to an ASP.NET Core Razor Class Library, still independent of other Heimdall packages.
-- Bundled Bootstrap 5.3.8 and all 26 Bootswatch 5.3.8 themes in minified LTR/RTL variants, plus one shared
+- Bundled Bootstrap 5.3.8 and Midnight in minified LTR/RTL variants, plus one shared
   Bootstrap JavaScript bundle including Popper. Added upstream licenses and a reproducible asset manifest.
 - Added BootstrapTheme and BootstrapAssets for typed theme selection and path-base-aware static asset URLs.
 

@@ -1,9 +1,9 @@
 # Pinned compatibility fixtures
 
-- `bootstrap-5.3.8.css`: unmodified upstream Bootstrap 5.3.8 distribution CSS from
-  https://raw.githubusercontent.com/twbs/bootstrap/v5.3.8/dist/css/bootstrap.css
-- `carousel-5.3.8.js`: upstream carousel source from
-  https://raw.githubusercontent.com/twbs/bootstrap/v5.3.8/js/src/carousel.js
+- `bootstrap-5.3.9.css`: unmodified upstream Bootstrap 5.3.9 distribution CSS from
+  https://raw.githubusercontent.com/twbs/bootstrap/v5.3.9/dist/css/bootstrap.css
+- `carousel-5.3.9.js`: upstream carousel source from
+  https://raw.githubusercontent.com/twbs/bootstrap/v5.3.9/js/src/carousel.js
 - `BOOTSTRAP-LICENSE`: upstream MIT license. Fixtures are test-only and are not shipped in the NuGet package.
 - `constants-5.0.1.json`: the 420 shipped class constants before modernization. Intentional new constants
   do not require updating this baseline; it protects existing output values.

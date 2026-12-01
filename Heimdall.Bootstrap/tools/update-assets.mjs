@@ -1,31 +1,32 @@
 // Run explicitly with Node 18+: node Heimdall.Bootstrap/tools/update-assets.mjs
 // Normal builds and package restores never download assets.
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { midnightAssets } from './midnight-assets.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const version = '5.3.8';
-const themes = ['brite', 'cerulean', 'cosmo', 'cyborg', 'darkly', 'flatly', 'journal',
-  'litera', 'lumen', 'lux', 'materia', 'minty', 'morph', 'pulse', 'quartz', 'sandstone',
-  'simplex', 'sketchy', 'slate', 'solar', 'spacelab', 'superhero', 'united', 'vapor', 'yeti', 'zephyr'];
+const version = '5.3.9';
 const files = [];
-for (const theme of ['default', ...themes]) {
-  for (const suffix of ['min.css', 'rtl.min.css']) {
-    files.push({
-      path: `wwwroot/css/${theme}/bootstrap.${suffix}`,
-      source: theme === 'default'
-        ? `https://raw.githubusercontent.com/twbs/bootstrap/v${version}/dist/css/bootstrap.${suffix}`
-        : `https://raw.githubusercontent.com/thomaspark/bootswatch/v${version}/dist/${theme}/bootstrap.${suffix}`
-    });
-  }
+for (const suffix of ['min.css', 'rtl.min.css']) {
+  files.push({
+    path: `wwwroot/css/default/bootstrap.${suffix}`,
+    source: `https://raw.githubusercontent.com/twbs/bootstrap/v${version}/dist/css/bootstrap.${suffix}`
+  });
 }
 files.push({ path: 'wwwroot/js/bootstrap.bundle.min.js', source: `https://raw.githubusercontent.com/twbs/bootstrap/v${version}/dist/js/bootstrap.bundle.min.js` });
 files.push({ path: 'licenses/bootstrap.txt', source: `https://raw.githubusercontent.com/twbs/bootstrap/v${version}/LICENSE` });
-files.push({ path: 'licenses/bootswatch.txt', source: `https://raw.githubusercontent.com/thomaspark/bootswatch/v${version}/LICENSE` });
 files.push({ path: 'licenses/popper.txt', source: 'https://raw.githubusercontent.com/floating-ui/floating-ui/v2.11.8/LICENSE.md' });
+
+// Custom themes are supplied as complete CSS files, not rebuilt from source.
+// Preserve their catalog entries and refresh hashes without replacing their assets.
+const manifest = JSON.parse(await readFile(path.join(root, 'assets-manifest.json'), 'utf8'));
+const upstreamPaths = new Set(files.map(file => file.path));
+const customThemes = manifest.themes;
+const customFiles = manifest.files.filter(file => !upstreamPaths.has(file.path));
+for (const file of customFiles) {
+  file.sha256 = createHash('sha256').update(await readFile(path.join(root, file.path))).digest('hex');
+}
 
 // Fetch and validate everything before updating the vendored files.
 const queue = [...files];
@@ -46,10 +47,6 @@ await Promise.all(Array.from({ length: 6 }, async () => {
     downloaded.set(file.path, content);
   }
 }));
-for (const file of await midnightAssets(root, downloaded)) {
-  downloaded.set(file.path, file.content);
-  files.push({ path: file.path, source: file.source });
-}
 for (const file of files) {
   const destination = path.join(root, file.path);
   await mkdir(path.dirname(destination), { recursive: true });
@@ -57,5 +54,5 @@ for (const file of files) {
   await writeFile(destination, content);
   file.sha256 = createHash('sha256').update(content).digest('hex');
 }
-await writeFile(path.join(root, 'assets-manifest.json'), JSON.stringify({ bootstrap: version, bootswatch: version, themes: [...themes, 'midnight'], files }, null, 2) + '\n');
-console.log(`Vendored ${themes.length} Bootswatch themes, Midnight, default Bootstrap (LTR/RTL), one JS bundle, and licenses.`);
+await writeFile(path.join(root, 'assets-manifest.json'), JSON.stringify({ bootstrap: version, themes: customThemes, files: [...files, ...customFiles] }, null, 2) + '\n');
+console.log(`Vendored default Bootstrap (LTR/RTL), one JS bundle, and licenses; preserved ${customThemes.length} custom themes.`);

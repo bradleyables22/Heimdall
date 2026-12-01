@@ -7,10 +7,7 @@ namespace Heimdall.Bootstrap;
 public static class BootstrapAssets
 {
     /// <summary>The bundled Bootstrap release, independent of the NuGet package version.</summary>
-    public const string BootstrapVersion = "5.3.8";
-
-    /// <summary>The bundled Bootswatch release.</summary>
-    public const string BootswatchVersion = "5.3.8";
+    public const string BootstrapVersion = "5.3.9";
 
     /// <summary>The application-relative RCL asset root.</summary>
     public const string ContentRoot = "/_content/HeimdallFramework.Bootstrap";
@@ -27,7 +24,10 @@ public static class BootstrapAssets
     public static string Stylesheet(BootstrapTheme theme = BootstrapTheme.Default, bool rtl = false, PathString pathBase = default)
     {
         if (!Enum.IsDefined(theme)) throw new ArgumentOutOfRangeException(nameof(theme));
-        return AssetPath($"/css/{theme.ToString().ToLowerInvariant()}/bootstrap{(rtl ? ".rtl" : "")}.min.css", pathBase);
+        var name = theme == BootstrapTheme.Default
+            ? "default/bootstrap"
+            : "midnight/" + System.Text.Json.JsonNamingPolicy.KebabCaseLower.ConvertName(theme.ToString());
+        return AssetPath($"/css/{name}{(rtl ? ".rtl" : "")}.min.css", pathBase);
     }
 
     /// <summary>Returns the shared minified Bootstrap JavaScript bundle URL. The bundle includes Popper.</summary>
@@ -39,63 +39,61 @@ public static class BootstrapAssets
         => pathBase.Add(new PathString(ContentRoot + asset)).ToUriComponent();
 }
 
-/// <summary>The bundled Bootstrap 5.3.8, Bootswatch, and custom stylesheets. Each theme includes both LTR and RTL CSS.</summary>
+/// <summary>The bundled Bootstrap 5.3.9 and custom stylesheets. Each theme includes both LTR and RTL CSS.</summary>
 public enum BootstrapTheme
 {
     /// <summary>Default Bootstrap.</summary>
     Default,
-    /// <summary>Brite.</summary>
-    Brite,
-    /// <summary>Cerulean.</summary>
-    Cerulean,
-    /// <summary>Cosmo.</summary>
-    Cosmo,
-    /// <summary>Cyborg.</summary>
-    Cyborg,
-    /// <summary>Darkly.</summary>
-    Darkly,
-    /// <summary>Flatly.</summary>
-    Flatly,
-    /// <summary>Journal.</summary>
-    Journal,
-    /// <summary>Litera.</summary>
-    Litera,
-    /// <summary>Lumen.</summary>
-    Lumen,
-    /// <summary>Lux.</summary>
-    Lux,
-    /// <summary>Materia.</summary>
-    Materia,
-    /// <summary>Minty.</summary>
-    Minty,
-    /// <summary>Morph.</summary>
-    Morph,
-    /// <summary>Pulse.</summary>
-    Pulse,
-    /// <summary>Quartz.</summary>
-    Quartz,
-    /// <summary>Sandstone.</summary>
-    Sandstone,
-    /// <summary>Simplex.</summary>
-    Simplex,
-    /// <summary>Sketchy.</summary>
-    Sketchy,
-    /// <summary>Slate.</summary>
-    Slate,
-    /// <summary>Solar.</summary>
-    Solar,
-    /// <summary>Spacelab.</summary>
-    Spacelab,
-    /// <summary>Superhero.</summary>
-    Superhero,
-    /// <summary>United.</summary>
-    United,
-    /// <summary>Vapor.</summary>
-    Vapor,
-    /// <summary>Yeti.</summary>
-    Yeti,
-    /// <summary>Zephyr.</summary>
-    Zephyr,
-    /// <summary>Midnight 2.0, a dark-only theme. Set data-bs-theme="dark" on the document.</summary>
-    Midnight
+    /// <summary>Midnight Original, a dark-only theme. Set data-bs-theme="dark" on the document.</summary>
+    Midnight = 27,
+    /// <summary>Midnight Arctic Berry, a dark-only theme.</summary>
+    MidnightArcticBerry,
+    /// <summary>Midnight Black Cherry, a dark-only theme.</summary>
+    MidnightBlackCherry,
+    /// <summary>Midnight Black Forest, a dark-only theme.</summary>
+    MidnightBlackForest,
+    /// <summary>Midnight Blackberry, a dark-only theme.</summary>
+    MidnightBlackberry,
+    /// <summary>Midnight Blood Orange, a dark-only theme.</summary>
+    MidnightBloodOrange,
+    /// <summary>Midnight Blue Lagoon, a dark-only theme.</summary>
+    MidnightBlueLagoon,
+    /// <summary>Midnight Blue Raspberry, a dark-only theme.</summary>
+    MidnightBlueRaspberry,
+    /// <summary>Midnight Blueberry, a dark-only theme.</summary>
+    MidnightBlueberry,
+    /// <summary>Midnight Caramel, a dark-only theme.</summary>
+    MidnightCaramel,
+    /// <summary>Midnight Cherry Lime, a dark-only theme.</summary>
+    MidnightCherryLime,
+    /// <summary>Midnight Cherry, a dark-only theme.</summary>
+    MidnightCherry,
+    /// <summary>Midnight Coconut, a dark-only theme.</summary>
+    MidnightCoconut,
+    /// <summary>Midnight Dragon Fruit, a dark-only theme.</summary>
+    MidnightDragonFruit,
+    /// <summary>Midnight Espresso, a dark-only theme.</summary>
+    MidnightEspresso,
+    /// <summary>Midnight Grape Lemon, a dark-only theme.</summary>
+    MidnightGrapeLemon,
+    /// <summary>Midnight Licorice, a dark-only theme.</summary>
+    MidnightLicorice,
+    /// <summary>Midnight Lime, a dark-only theme.</summary>
+    MidnightLime,
+    /// <summary>Midnight Mango Lime, a dark-only theme.</summary>
+    MidnightMangoLime,
+    /// <summary>Midnight Matcha, a dark-only theme.</summary>
+    MidnightMatcha,
+    /// <summary>Midnight Mint, a dark-only theme.</summary>
+    MidnightMint,
+    /// <summary>Midnight Orange, a dark-only theme.</summary>
+    MidnightOrange,
+    /// <summary>Midnight Peach, a dark-only theme.</summary>
+    MidnightPeach,
+    /// <summary>Midnight Pineapple, a dark-only theme.</summary>
+    MidnightPineapple,
+    /// <summary>Midnight Strawberry Kiwi, a dark-only theme.</summary>
+    MidnightStrawberryKiwi,
+    /// <summary>Midnight Watermelon, a dark-only theme.</summary>
+    MidnightWatermelon,
 }

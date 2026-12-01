@@ -8,7 +8,7 @@ namespace Heimdall.Bootstrap.Tests;
 public class CompatibilityTests
 {
     private static readonly HashSet<string> Selectors = Regex.Matches(
-        File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "Fixtures", "bootstrap-5.3.8.css")),
+        File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "Fixtures", "bootstrap-5.3.9.css")),
         @"\.([a-zA-Z_][a-zA-Z0-9_-]*)")
         .Select(m => m.Groups[1].Value).ToHashSet(StringComparer.Ordinal);
 
@@ -27,7 +27,7 @@ public class CompatibilityTests
             // slide is a JavaScript behavior marker, not a CSS selector.
             if (type == typeof(Bs.Carousel) && field.Name == nameof(Bs.Carousel.Slide))
             {
-                var carousel = File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "Fixtures", "carousel-5.3.8.js"));
+                var carousel = File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "Fixtures", "carousel-5.3.9.js"));
                 Assert.Contains("const CLASS_NAME_SLIDE = '" + field.GetValue(null) + "'", carousel);
                 continue;
             }
