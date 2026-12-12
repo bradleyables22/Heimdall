@@ -20,12 +20,13 @@ Pages render as normal documents, interactions run server-side content invocatio
 | --- | --- |
 | [`HeimdallFramework.Server`](https://www.nuget.org/packages/HeimdallFramework.Server) | ASP.NET Core server runtime, content invocations, pages, Bifrost, and static generation |
 | [`HeimdallFramework.Rendering`](https://www.nuget.org/packages/HeimdallFramework.Rendering) | HTML builders, shared Blazor/Razor fluent attributes, Tag Helpers, and typed fragments |
-| [`HeimdallFramework.Web`](https://www.nuget.org/packages/HeimdallFramework.Web) | Browser runtime distributed as Razor Class Library assets |
-| [`HeimdallFramework.Bootstrap`](https://www.nuget.org/packages/HeimdallFramework.Bootstrap) | Optional strongly typed Bootstrap class helpers |
+| [`HeimdallFramework.Web`](https://www.nuget.org/packages/HeimdallFramework.Web) | Browser runtime, frontend plugin SDK, and attribute shortcuts distributed as Razor Class Library assets |
+| [`HeimdallFramework.Bootstrap`](https://www.nuget.org/packages/HeimdallFramework.Bootstrap) | Typed Bootstrap helpers, Bootstrap assets, and Midnight dark themes |
+| [`HeimdallFramework.Functions`](Heimdall.Functions/README.md) | Azure Functions isolated-worker hosting for the Heimdall request pipeline (local preview) |
 
-An unpublished Azure Functions isolated-worker integration is available locally in
-[`Heimdall.Functions`](Heimdall.Functions/README.md), with integration tests and a
-[real worker E2E host](Heimdall.Functions.E2E/README.md). The current package is `1.0.3-preview` and targets Server/Web `5.1.2`.
+The Functions integration is available locally in [`Heimdall.Functions`](Heimdall.Functions/README.md),
+with integration tests and a [real worker E2E host](Heimdall.Functions.E2E/README.md).
+Its project currently specifies `1.0.4-preview` and references Server/Web `5.1.3`.
 
 Most interactive applications use both the Server and Web packages:
 
