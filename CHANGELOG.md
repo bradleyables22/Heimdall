@@ -4,6 +4,11 @@ Notable changes to the Heimdall solution are recorded here. Package-specific det
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and released packages use semantic versioning.
 
+## [5.1.3] - Unreleased
+
+- Aligned Server and Web at 5.1.3 and the Functions preview at 1.0.4.
+- Carries forward explicit antiforgery rejection markers and page-level credentials for browser invocations, CSRF, and SSE.
+
 ## [5.1.1] - Unreleased
 
 - Added the reusable `HeimdallRequestPipeline` used by the isolated-worker Azure Functions adapter.

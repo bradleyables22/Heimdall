@@ -14,7 +14,7 @@
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageTags>heimdall framework;html;ssr;aspnetcore;azure;azure functions;isolated worker;serverless;sse</PackageTags>
     <PackageProjectUrl>https://heimdall-framework.org</PackageProjectUrl>
-    <PackageReleaseNotes>1.0.3 preview targets Server/Web 5.1.2 with explicit antiforgery rejection signals and page-level cross-origin credentials.</PackageReleaseNotes>
+    <PackageReleaseNotes>1.0.4 preview targets Server/Web 5.1.3, including explicit antiforgery rejection signals and page-level cross-origin credentials.</PackageReleaseNotes>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryUrl>https://github.com/bradleyables22/Heimdall</RepositoryUrl>
     <RepositoryType>git</RepositoryType>

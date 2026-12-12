@@ -1,5 +1,10 @@
 # HeimdallFramework.Web changelog
 
+## [5.1.3] - Unreleased
+
+- Carries forward consistent page-level credential configuration for invocations, CSRF, and SSE.
+- Retains antiforgery retries only for explicitly marked rejections.
+
 ## [5.1.2] - Unreleased
 
 - Added explicit antiforgery rejection signals and bounded browser recovery without replaying business-validation failures.

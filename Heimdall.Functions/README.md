@@ -1,6 +1,6 @@
 # HeimdallFramework.Functions
 
-The Heimdall HTTP pipeline for **.NET 10 isolated-worker Azure Functions with ASP.NET Core integration**. This is the `1.0.3-preview` package; use it with `HeimdallFramework.Server` and `HeimdallFramework.Web` `5.1.2`.
+The Heimdall HTTP pipeline for **.NET 10 isolated-worker Azure Functions with ASP.NET Core integration**. This project specifies `1.0.4-preview`; use it with `HeimdallFramework.Server` and `HeimdallFramework.Web` `5.1.3`.
 
 For a single-app UI, use the Functions template and register pages in `Program.cs`. The package supplies the HTTP trigger when the project sets `<HeimdallFunctionsHttpTrigger>true</HeimdallFunctionsHttpTrigger>`. No Function class is needed. The generated trigger uses anonymous host authorization; page authorization still runs through Heimdall. Existing explicit-trigger apps are unchanged because this setting is opt-in. Remove an existing catch-all trigger before enabling it.
 
@@ -41,7 +41,7 @@ For a hand-written GET trigger, call `heimdall.RenderPageAsync(request, (service
 
 ## Single-app starter
 
-The unified `HeimdallFramework.Templates` **5.1.5** package includes the no-auth `heimdall-functions` starter. Install the template package and make `HeimdallFramework.Functions` `1.0.3-preview`, `HeimdallFramework.Server` `5.1.2`, and `HeimdallFramework.Web` `5.1.2` available through NuGet:
+The unified `HeimdallFramework.Templates` **5.1.5** package includes the no-auth `heimdall-functions` starter. Install the template package and make `HeimdallFramework.Functions` `1.0.4-preview`, `HeimdallFramework.Server` `5.1.3`, and `HeimdallFramework.Web` `5.1.3` available through NuGet:
 
 ```powershell
 dotnet new heimdall-functions -n MyFunctionsUi
@@ -143,4 +143,4 @@ See `Heimdall.Functions.Tests` for shared-pipeline integration coverage and `Hei
 
 ## Page backends and scale-out
 
-See [the deployment guide](https://heimdall-framework.org/azure-functions) for the template's managed-identity Blob key store and [frontend integration](https://heimdall-framework.org/distributed-frontends) for per-page endpoint configuration, credentials, and CORS. Server/Web 5.1.2 marks antiforgery rejection with HTTP 400 plus X-Heimdall-Antiforgery: invalid; expose this header to cross-origin clients for safe one-time recovery.
+See [the deployment guide](https://heimdall-framework.org/azure-functions) for the template's managed-identity Blob key store and [frontend integration](https://heimdall-framework.org/distributed-frontends) for per-page endpoint configuration, credentials, and CORS. Server/Web 5.1.3 marks antiforgery rejection with HTTP 400 plus X-Heimdall-Antiforgery: invalid; expose this header to cross-origin clients for safe one-time recovery.

@@ -14,8 +14,8 @@
     "test:types": "tsc -p tests/types/tsconfig.json"
   },
   "devDependencies": {
-    "esbuild": "0.28.0",
-    "eslint": "^10.5.0",
+    "esbuild": "0.28.2",
+    "eslint": "^10.17.0",
     "playwright": "1.59.1",
     "typescript": "5.9.3"
   }

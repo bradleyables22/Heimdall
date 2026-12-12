@@ -1,5 +1,9 @@
 # HeimdallFramework.Functions changelog
 
+## [1.0.4-preview] - Unreleased
+
+- Aligned the Functions adapter with Server and Web 5.1.3, including explicit antiforgery rejection signals and page-level cross-origin credentials.
+
 ## [1.0.3-preview] - Unreleased
 
 - Added explicit antiforgery rejection signals and bounded browser recovery without replaying business-validation failures.

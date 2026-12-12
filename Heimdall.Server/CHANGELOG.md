@@ -1,5 +1,9 @@
 # HeimdallFramework.Server changelog
 
+## [5.1.3] - Unreleased
+
+- Carries forward explicit pre-invocation antiforgery rejection markers for safe browser recovery, including Functions hosting.
+
 ## [5.1.2] - Unreleased
 
 - Added explicit antiforgery rejection signals and bounded browser recovery without replaying business-validation failures.
